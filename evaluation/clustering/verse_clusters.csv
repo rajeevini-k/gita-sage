@@ -1,0 +1,702 @@
+embedding_index,verse_id,verse_reference,chapter_number,chapter_name,embedding_token_count,embedding_text_source,cluster
+0,1,1.1,1,Arjuna Visada Yoga,38,english_meanings,0
+1,2,1.2,1,Arjuna Visada Yoga,28,english_meanings,0
+2,3,1.3,1,Arjuna Visada Yoga,36,english_meanings,0
+3,4,1.4,1,Arjuna Visada Yoga,43,english_meanings,0
+4,5,1.5,1,Arjuna Visada Yoga,41,english_meanings,0
+5,6,1.6,1,Arjuna Visada Yoga,32,english_meanings,0
+6,7,1.7,1,Arjuna Visada Yoga,27,english_meanings,1
+7,8,1.8,1,Arjuna Visada Yoga,34,english_meanings,0
+8,9,1.9,1,Arjuna Visada Yoga,29,english_meanings,1
+9,10,1.10,1,Arjuna Visada Yoga,28,english_meanings,1
+10,11,1.11,1,Arjuna Visada Yoga,26,english_meanings,0
+11,12,1.12,1,Arjuna Visada Yoga,34,english_meanings,0
+12,13,1.13,1,Arjuna Visada Yoga,25,english_meanings,1
+13,14,1.14,1,Arjuna Visada Yoga,32,english_meanings,0
+14,15,1.15,1,Arjuna Visada Yoga,63,english_meanings,0
+15,16,1.16,1,Arjuna Visada Yoga,40,english_meanings,0
+16,17,1.17,1,Arjuna Visada Yoga,42,english_meanings,0
+17,18,1.18,1,Arjuna Visada Yoga,40,english_meanings,0
+18,19,1.19,1,Arjuna Visada Yoga,26,english_meanings,0
+19,20,1.20,1,Arjuna Visada Yoga,48,english_meanings,0
+20,21,1.21,1,Arjuna Visada Yoga,21,english_meanings,0
+21,22,1.22,1,Arjuna Visada Yoga,24,english_meanings,1
+22,23,1.23,1,Arjuna Visada Yoga,34,english_meanings,0
+23,24,1.24,1,Arjuna Visada Yoga,34,english_meanings,0
+24,25,1.25,1,Arjuna Visada Yoga,36,english_meanings,0
+25,26,1.26,1,Arjuna Visada Yoga,35,english_meanings,0
+26,27,1.27,1,Arjuna Visada Yoga,24,english_meanings,0
+27,28,1.28,1,Arjuna Visada Yoga,15,english_meanings,0
+28,29,1.29,1,Arjuna Visada Yoga,29,english_meanings,1
+29,30,1.30,1,Arjuna Visada Yoga,33,english_meanings,0
+30,31,1.31,1,Arjuna Visada Yoga,33,english_meanings,0
+31,32,1.32,1,Arjuna Visada Yoga,40,english_meanings,0
+32,33,1.33,1,Arjuna Visada Yoga,23,english_meanings,1
+33,34,1.34,1,Arjuna Visada Yoga,30,english_meanings,0
+34,35,1.35,1,Arjuna Visada Yoga,39,english_meanings,0
+35,36,1.36,1,Arjuna Visada Yoga,43,english_meanings,0
+36,37,1.37,1,Arjuna Visada Yoga,42,english_meanings,0
+37,38,1.38,1,Arjuna Visada Yoga,29,english_meanings,1
+38,39,1.39,1,Arjuna Visada Yoga,33,english_meanings,0
+39,40,1.40,1,Arjuna Visada Yoga,27,english_meanings,1
+40,41,1.41,1,Arjuna Visada Yoga,35,english_meanings,0
+41,42,1.42,1,Arjuna Visada Yoga,31,english_meanings,1
+42,43,1.43,1,Arjuna Visada Yoga,27,english_meanings,1
+43,44,1.44,1,Arjuna Visada Yoga,32,english_meanings,0
+44,45,1.45,1,Arjuna Visada Yoga,27,english_meanings,1
+45,46,1.46,1,Arjuna Visada Yoga,33,english_meanings,0
+46,47,1.47,1,Arjuna Visada Yoga,25,english_meanings,0
+47,48,2.1,2,Sankhya Yoga,35,english_meanings,0
+48,49,2.2,2,Sankhya Yoga,37,english_meanings,0
+49,50,2.3,2,Sankhya Yoga,32,english_meanings,0
+50,51,2.4,2,Sankhya Yoga,39,english_meanings,0
+51,52,2.5,2,Sankhya Yoga,34,english_meanings,1
+52,53,2.6,2,Sankhya Yoga,45,english_meanings,0
+53,54,2.7,2,Sankhya Yoga,38,english_meanings,1
+54,55,2.8,2,Sankhya Yoga,35,english_meanings,1
+55,56,2.9,2,Sankhya Yoga,55,english_meanings,0
+56,57,2.10,2,Sankhya Yoga,45,english_meanings,0
+57,58,2.11,2,Sankhya Yoga,28,english_meanings,1
+58,59,2.12,2,Sankhya Yoga,28,english_meanings,1
+59,60,2.13,2,Sankhya Yoga,29,english_meanings,1
+60,61,2.14,2,Sankhya Yoga,35,english_meanings,0
+61,62,2.15,2,Sankhya Yoga,29,english_meanings,0
+62,63,2.16,2,Sankhya Yoga,34,english_meanings,1
+63,64,2.17,2,Sankhya Yoga,32,english_meanings,1
+64,65,2.18,2,Sankhya Yoga,32,english_meanings,0
+65,66,2.19,2,Sankhya Yoga,26,english_meanings,1
+66,67,2.20,2,Sankhya Yoga,35,english_meanings,1
+67,68,2.21,2,Sankhya Yoga,27,english_meanings,1
+68,69,2.22,2,Sankhya Yoga,26,english_meanings,1
+69,70,2.23,2,Sankhya Yoga,23,english_meanings,1
+70,71,2.24,2,Sankhya Yoga,42,english_meanings,1
+71,72,2.25,2,Sankhya Yoga,37,english_meanings,1
+72,73,2.26,2,Sankhya Yoga,34,english_meanings,0
+73,74,2.27,2,Sankhya Yoga,29,english_meanings,1
+74,75,2.28,2,Sankhya Yoga,31,english_meanings,0
+75,76,2.29,2,Sankhya Yoga,33,english_meanings,1
+76,77,2.30,2,Sankhya Yoga,35,english_meanings,0
+77,78,2.31,2,Sankhya Yoga,33,english_meanings,1
+78,79,2.32,2,Sankhya Yoga,25,english_meanings,0
+79,80,2.33,2,Sankhya Yoga,29,english_meanings,1
+80,81,2.34,2,Sankhya Yoga,27,english_meanings,1
+81,82,2.35,2,Sankhya Yoga,42,english_meanings,1
+82,83,2.36,2,Sankhya Yoga,21,english_meanings,1
+83,84,2.37,2,Sankhya Yoga,34,english_meanings,0
+84,85,2.38,2,Sankhya Yoga,23,english_meanings,1
+85,86,2.39,2,Sankhya Yoga,41,english_meanings,0
+86,87,2.40,2,Sankhya Yoga,23,english_meanings,1
+87,88,2.41,2,Sankhya Yoga,29,english_meanings,1
+88,89,2.42,2,Sankhya Yoga,66,english_meanings,0
+89,90,2.43,2,Sankhya Yoga,39,english_meanings,1
+90,91,2.44,2,Sankhya Yoga,26,english_meanings,1
+91,92,2.45,2,Sankhya Yoga,47,english_meanings,0
+92,93,2.46,2,Sankhya Yoga,32,english_meanings,1
+93,94,2.47,2,Sankhya Yoga,30,english_meanings,1
+94,95,2.48,2,Sankhya Yoga,32,english_meanings,0
+95,96,2.49,2,Sankhya Yoga,37,english_meanings,0
+96,97,2.50,2,Sankhya Yoga,31,english_meanings,1
+97,98,2.51,2,Sankhya Yoga,35,english_meanings,1
+98,99,2.52,2,Sankhya Yoga,30,english_meanings,1
+99,100,2.53,2,Sankhya Yoga,35,english_meanings,1
+100,101,2.54,2,Sankhya Yoga,34,english_meanings,0
+101,102,2.55,2,Sankhya Yoga,41,english_meanings,0
+102,103,2.56,2,Sankhya Yoga,29,english_meanings,1
+103,104,2.57,2,Sankhya Yoga,25,english_meanings,1
+104,105,2.58,2,Sankhya Yoga,22,english_meanings,1
+105,106,2.59,2,Sankhya Yoga,30,english_meanings,1
+106,107,2.60,2,Sankhya Yoga,31,english_meanings,0
+107,108,2.61,2,Sankhya Yoga,28,english_meanings,0
+108,109,2.62,2,Sankhya Yoga,24,english_meanings,1
+109,110,2.63,2,Sankhya Yoga,36,english_meanings,1
+110,111,2.64,2,Sankhya Yoga,33,english_meanings,1
+111,112,2.65,2,Sankhya Yoga,23,english_meanings,1
+112,113,2.66,2,Sankhya Yoga,30,english_meanings,1
+113,114,2.67,2,Sankhya Yoga,25,english_meanings,1
+114,115,2.68,2,Sankhya Yoga,23,english_meanings,1
+115,116,2.69,2,Sankhya Yoga,24,english_meanings,1
+116,117,2.70,2,Sankhya Yoga,31,english_meanings,1
+117,118,2.71,2,Sankhya Yoga,30,english_meanings,1
+118,119,2.72,2,Sankhya Yoga,37,english_meanings,0
+119,120,3.1,3,Karma Yoga,41,english_meanings,0
+120,121,3.2,3,Karma Yoga,30,english_meanings,1
+121,122,3.3,3,Karma Yoga,47,english_meanings,1
+122,123,3.4,3,Karma Yoga,29,english_meanings,1
+123,124,3.5,3,Karma Yoga,26,english_meanings,1
+124,125,3.6,3,Karma Yoga,26,english_meanings,1
+125,126,3.7,3,Karma Yoga,25,english_meanings,0
+126,127,3.8,3,Karma Yoga,24,english_meanings,1
+127,128,3.9,3,Karma Yoga,38,english_meanings,0
+128,129,3.10,3,Karma Yoga,26,english_meanings,1
+129,130,3.11,3,Karma Yoga,29,english_meanings,1
+130,131,3.12,3,Karma Yoga,33,english_meanings,1
+131,132,3.13,3,Karma Yoga,36,english_meanings,1
+132,133,3.14,3,Karma Yoga,30,english_meanings,1
+133,134,3.15,3,Karma Yoga,38,english_meanings,1
+134,135,3.16,3,Karma Yoga,33,english_meanings,0
+135,136,3.17,3,Karma Yoga,28,english_meanings,1
+136,137,3.18,3,Karma Yoga,31,english_meanings,1
+137,138,3.19,3,Karma Yoga,21,english_meanings,1
+138,139,3.20,3,Karma Yoga,30,english_meanings,1
+139,140,3.21,3,Karma Yoga,21,english_meanings,1
+140,141,3.22,3,Karma Yoga,27,english_meanings,0
+141,142,3.23,3,Karma Yoga,31,english_meanings,0
+142,143,3.24,3,Karma Yoga,30,english_meanings,1
+143,144,3.25,3,Karma Yoga,31,english_meanings,0
+144,145,3.26,3,Karma Yoga,37,english_meanings,1
+145,146,3.27,3,Karma Yoga,37,english_meanings,1
+146,147,3.28,3,Karma Yoga,51,english_meanings,1
+147,148,3.29,3,Karma Yoga,33,english_meanings,1
+148,149,3.30,3,Karma Yoga,34,english_meanings,1
+149,150,3.31,3,Karma Yoga,30,english_meanings,1
+150,151,3.32,3,Karma Yoga,26,english_meanings,1
+151,152,3.33,3,Karma Yoga,22,english_meanings,1
+152,153,3.34,3,Karma Yoga,27,english_meanings,1
+153,154,3.35,3,Karma Yoga,32,english_meanings,1
+154,155,3.36,3,Karma Yoga,35,english_meanings,0
+155,156,3.37,3,Karma Yoga,31,english_meanings,1
+156,157,3.38,3,Karma Yoga,30,english_meanings,1
+157,158,3.39,3,Karma Yoga,30,english_meanings,0
+158,159,3.40,3,Karma Yoga,26,english_meanings,1
+159,160,3.41,3,Karma Yoga,31,english_meanings,0
+160,161,3.42,3,Karma Yoga,29,english_meanings,1
+161,162,3.43,3,Karma Yoga,40,english_meanings,1
+162,163,4.1,4,Jnana Karma Sanyasa Yoga,54,english_meanings,0
+163,164,4.2,4,Jnana Karma Sanyasa Yoga,43,english_meanings,0
+164,165,4.3,4,Jnana Karma Sanyasa Yoga,29,english_meanings,1
+165,166,4.4,4,Jnana Karma Sanyasa Yoga,29,english_meanings,0
+166,167,4.5,4,Jnana Karma Sanyasa Yoga,32,english_meanings,0
+167,168,4.6,4,Jnana Karma Sanyasa Yoga,33,english_meanings,1
+168,169,4.7,4,Jnana Karma Sanyasa Yoga,27,english_meanings,0
+169,170,4.8,4,Jnana Karma Sanyasa Yoga,27,english_meanings,1
+170,171,4.9,4,Jnana Karma Sanyasa Yoga,26,english_meanings,0
+171,172,4.10,4,Jnana Karma Sanyasa Yoga,36,english_meanings,1
+172,173,4.11,4,Jnana Karma Sanyasa Yoga,31,english_meanings,0
+173,174,4.12,4,Jnana Karma Sanyasa Yoga,28,english_meanings,1
+174,175,4.13,4,Jnana Karma Sanyasa Yoga,33,english_meanings,1
+175,176,4.14,4,Jnana Karma Sanyasa Yoga,26,english_meanings,1
+176,177,4.15,4,Jnana Karma Sanyasa Yoga,28,english_meanings,1
+177,178,4.16,4,Jnana Karma Sanyasa Yoga,34,english_meanings,1
+178,179,4.17,4,Jnana Karma Sanyasa Yoga,25,english_meanings,1
+179,180,4.18,4,Jnana Karma Sanyasa Yoga,25,english_meanings,1
+180,181,4.19,4,Jnana Karma Sanyasa Yoga,26,english_meanings,1
+181,182,4.20,4,Jnana Karma Sanyasa Yoga,25,english_meanings,1
+182,183,4.21,4,Jnana Karma Sanyasa Yoga,24,english_meanings,1
+183,184,4.22,4,Jnana Karma Sanyasa Yoga,30,english_meanings,1
+184,185,4.23,4,Jnana Karma Sanyasa Yoga,28,english_meanings,1
+185,186,4.24,4,Jnana Karma Sanyasa Yoga,46,english_meanings,1
+186,187,4.25,4,Jnana Karma Sanyasa Yoga,27,english_meanings,1
+187,188,4.26,4,Jnana Karma Sanyasa Yoga,37,english_meanings,1
+188,189,4.27,4,Jnana Karma Sanyasa Yoga,25,english_meanings,1
+189,190,4.28,4,Jnana Karma Sanyasa Yoga,56,english_meanings,1
+190,191,4.29,4,Jnana Karma Sanyasa Yoga,64,english_meanings,1
+191,192,4.30,4,Jnana Karma Sanyasa Yoga,40,english_meanings,1
+192,193,4.31,4,Jnana Karma Sanyasa Yoga,39,english_meanings,0
+193,194,4.32,4,Jnana Karma Sanyasa Yoga,30,english_meanings,1
+194,195,4.33,4,Jnana Karma Sanyasa Yoga,35,english_meanings,0
+195,196,4.34,4,Jnana Karma Sanyasa Yoga,34,english_meanings,1
+196,197,4.35,4,Jnana Karma Sanyasa Yoga,42,english_meanings,0
+197,198,4.36,4,Jnana Karma Sanyasa Yoga,26,english_meanings,1
+198,199,4.37,4,Jnana Karma Sanyasa Yoga,25,english_meanings,0
+199,200,4.38,4,Jnana Karma Sanyasa Yoga,34,english_meanings,1
+200,201,4.39,4,Jnana Karma Sanyasa Yoga,28,english_meanings,1
+201,202,4.40,4,Jnana Karma Sanyasa Yoga,28,english_meanings,1
+202,203,4.41,4,Jnana Karma Sanyasa Yoga,44,english_meanings,0
+203,204,4.42,4,Jnana Karma Sanyasa Yoga,37,english_meanings,0
+204,205,5.1,5,Karma Sanyasa Yoga,35,english_meanings,0
+205,206,5.2,5,Karma Sanyasa Yoga,31,english_meanings,1
+206,207,5.3,5,Karma Sanyasa Yoga,34,english_meanings,1
+207,208,5.4,5,Karma Sanyasa Yoga,28,english_meanings,1
+208,209,5.5,5,Karma Sanyasa Yoga,38,english_meanings,1
+209,210,5.6,5,Karma Sanyasa Yoga,32,english_meanings,1
+210,211,5.7,5,Karma Sanyasa Yoga,39,english_meanings,1
+211,212,5.8,5,Karma Sanyasa Yoga,54,english_meanings,1
+212,213,5.9,5,Karma Sanyasa Yoga,29,english_meanings,1
+213,214,5.10,5,Karma Sanyasa Yoga,26,english_meanings,1
+214,215,5.11,5,Karma Sanyasa Yoga,30,english_meanings,1
+215,216,5.12,5,Karma Sanyasa Yoga,43,english_meanings,1
+216,217,5.13,5,Karma Sanyasa Yoga,34,english_meanings,1
+217,218,5.14,5,Karma Sanyasa Yoga,27,english_meanings,1
+218,219,5.15,5,Karma Sanyasa Yoga,33,english_meanings,1
+219,220,5.16,5,Karma Sanyasa Yoga,26,english_meanings,1
+220,221,5.17,5,Karma Sanyasa Yoga,50,english_meanings,1
+221,222,5.18,5,Karma Sanyasa Yoga,31,english_meanings,1
+222,223,5.19,5,Karma Sanyasa Yoga,32,english_meanings,1
+223,224,5.20,5,Karma Sanyasa Yoga,31,english_meanings,1
+224,225,5.21,5,Karma Sanyasa Yoga,31,english_meanings,1
+225,226,5.22,5,Karma Sanyasa Yoga,38,english_meanings,0
+226,227,5.23,5,Karma Sanyasa Yoga,29,english_meanings,1
+227,228,5.24,5,Karma Sanyasa Yoga,32,english_meanings,1
+228,229,5.25,5,Karma Sanyasa Yoga,34,english_meanings,1
+229,230,5.26,5,Karma Sanyasa Yoga,40,english_meanings,1
+230,231,5.27,5,Karma Sanyasa Yoga,46,english_meanings,1
+231,232,5.28,5,Karma Sanyasa Yoga,26,english_meanings,1
+232,233,5.29,5,Karma Sanyasa Yoga,34,english_meanings,1
+233,234,6.1,6,Dhyana Yoga,35,english_meanings,1
+234,235,6.2,6,Dhyana Yoga,30,english_meanings,0
+235,236,6.3,6,Dhyana Yoga,32,english_meanings,1
+236,237,6.4,6,Dhyana Yoga,36,english_meanings,1
+237,238,6.5,6,Dhyana Yoga,30,english_meanings,1
+238,239,6.6,6,Dhyana Yoga,38,english_meanings,1
+239,240,6.7,6,Dhyana Yoga,30,english_meanings,1
+240,241,6.8,6,Dhyana Yoga,41,english_meanings,1
+241,242,6.9,6,Dhyana Yoga,33,english_meanings,1
+242,243,6.10,6,Dhyana Yoga,33,english_meanings,1
+243,244,6.11,6,Dhyana Yoga,31,english_meanings,1
+244,245,6.12,6,Dhyana Yoga,30,english_meanings,1
+245,246,6.13,6,Dhyana Yoga,23,english_meanings,1
+246,247,6.14,6,Dhyana Yoga,34,english_meanings,1
+247,248,6.15,6,Dhyana Yoga,34,english_meanings,1
+248,249,6.16,6,Dhyana Yoga,42,english_meanings,0
+249,250,6.17,6,Dhyana Yoga,21,english_meanings,1
+250,251,6.18,6,Dhyana Yoga,33,english_meanings,1
+251,252,6.19,6,Dhyana Yoga,33,english_meanings,1
+252,253,6.20,6,Dhyana Yoga,33,english_meanings,1
+253,254,6.21,6,Dhyana Yoga,28,english_meanings,1
+254,255,6.22,6,Dhyana Yoga,29,english_meanings,1
+255,256,6.23,6,Dhyana Yoga,35,english_meanings,1
+256,257,6.24,6,Dhyana Yoga,23,english_meanings,1
+257,258,6.25,6,Dhyana Yoga,31,english_meanings,1
+258,259,6.26,6,Dhyana Yoga,24,english_meanings,1
+259,260,6.27,6,Dhyana Yoga,24,english_meanings,1
+260,261,6.28,6,Dhyana Yoga,31,english_meanings,1
+261,262,6.29,6,Dhyana Yoga,25,english_meanings,1
+262,263,6.30,6,Dhyana Yoga,23,english_meanings,1
+263,264,6.31,6,Dhyana Yoga,27,english_meanings,1
+264,265,6.32,6,Dhyana Yoga,22,english_meanings,0
+265,266,6.33,6,Dhyana Yoga,42,english_meanings,0
+266,267,6.34,6,Dhyana Yoga,24,english_meanings,0
+267,268,6.35,6,Dhyana Yoga,32,english_meanings,0
+268,269,6.36,6,Dhyana Yoga,34,english_meanings,1
+269,270,6.37,6,Dhyana Yoga,31,english_meanings,0
+270,271,6.38,6,Dhyana Yoga,30,english_meanings,0
+271,272,6.39,6,Dhyana Yoga,27,english_meanings,1
+272,273,6.40,6,Dhyana Yoga,41,english_meanings,0
+273,274,6.41,6,Dhyana Yoga,29,english_meanings,1
+274,275,6.42,6,Dhyana Yoga,29,english_meanings,1
+275,276,6.43,6,Dhyana Yoga,29,english_meanings,0
+276,277,6.44,6,Dhyana Yoga,32,english_meanings,1
+277,278,6.45,6,Dhyana Yoga,29,english_meanings,1
+278,279,6.46,6,Dhyana Yoga,36,english_meanings,0
+279,280,6.47,6,Dhyana Yoga,38,english_meanings,1
+280,281,7.1,7,Gyaan Vigyana Yoga,40,english_meanings,0
+281,282,7.2,7,Gyaan Vigyana Yoga,27,english_meanings,1
+282,283,7.3,7,Gyaan Vigyana Yoga,29,english_meanings,1
+283,284,7.4,7,Gyaan Vigyana Yoga,21,english_meanings,1
+284,285,7.5,7,Gyaan Vigyana Yoga,26,english_meanings,1
+285,286,7.6,7,Gyaan Vigyana Yoga,23,english_meanings,1
+286,287,7.7,7,Gyaan Vigyana Yoga,28,english_meanings,0
+287,288,7.8,7,Gyaan Vigyana Yoga,39,english_meanings,0
+288,289,7.9,7,Gyaan Vigyana Yoga,32,english_meanings,1
+289,290,7.10,7,Gyaan Vigyana Yoga,33,english_meanings,0
+290,291,7.11,7,Gyaan Vigyana Yoga,34,english_meanings,0
+291,292,7.12,7,Gyaan Vigyana Yoga,40,english_meanings,1
+292,293,7.13,7,Gyaan Vigyana Yoga,29,english_meanings,1
+293,294,7.14,7,Gyaan Vigyana Yoga,56,english_meanings,1
+294,295,7.15,7,Gyaan Vigyana Yoga,37,english_meanings,1
+295,296,7.16,7,Gyaan Vigyana Yoga,39,english_meanings,0
+296,297,7.17,7,Gyaan Vigyana Yoga,32,english_meanings,1
+297,298,7.18,7,Gyaan Vigyana Yoga,28,english_meanings,1
+298,299,7.19,7,Gyaan Vigyana Yoga,32,english_meanings,0
+299,300,7.20,7,Gyaan Vigyana Yoga,30,english_meanings,1
+300,301,7.21,7,Gyaan Vigyana Yoga,22,english_meanings,1
+301,302,7.22,7,Gyaan Vigyana Yoga,28,english_meanings,1
+302,303,7.23,7,Gyaan Vigyana Yoga,33,english_meanings,1
+303,304,7.24,7,Gyaan Vigyana Yoga,24,english_meanings,1
+304,305,7.25,7,Gyaan Vigyana Yoga,29,english_meanings,1
+305,306,7.26,7,Gyaan Vigyana Yoga,21,english_meanings,0
+306,307,7.27,7,Gyaan Vigyana Yoga,34,english_meanings,0
+307,308,7.28,7,Gyaan Vigyana Yoga,21,english_meanings,1
+308,309,7.29,7,Gyaan Vigyana Yoga,30,english_meanings,1
+309,310,7.30,7,Gyaan Vigyana Yoga,45,english_meanings,1
+310,311,8.1,8,Akshara Brahma Yoga,41,english_meanings,0
+311,312,8.2,8,Akshara Brahma Yoga,49,english_meanings,0
+312,313,8.3,8,Akshara Brahma Yoga,42,english_meanings,1
+313,314,8.4,8,Akshara Brahma Yoga,44,english_meanings,1
+314,315,8.5,8,Akshara Brahma Yoga,30,english_meanings,1
+315,316,8.6,8,Akshara Brahma Yoga,35,english_meanings,0
+316,317,8.7,8,Akshara Brahma Yoga,24,english_meanings,1
+317,318,8.8,8,Akshara Brahma Yoga,35,english_meanings,0
+318,319,8.9,8,Akshara Brahma Yoga,37,english_meanings,1
+319,320,8.10,8,Akshara Brahma Yoga,39,english_meanings,1
+320,321,8.11,8,Akshara Brahma Yoga,37,english_meanings,1
+321,322,8.12,8,Akshara Brahma Yoga,33,english_meanings,1
+322,323,8.13,8,Akshara Brahma Yoga,39,english_meanings,1
+323,324,8.14,8,Akshara Brahma Yoga,31,english_meanings,0
+324,325,8.15,8,Akshara Brahma Yoga,22,english_meanings,1
+325,326,8.16,8,Akshara Brahma Yoga,29,english_meanings,0
+326,327,8.17,8,Akshara Brahma Yoga,28,english_meanings,0
+327,328,8.18,8,Akshara Brahma Yoga,46,english_meanings,1
+328,329,8.19,8,Akshara Brahma Yoga,34,english_meanings,0
+329,330,8.20,8,Akshara Brahma Yoga,33,english_meanings,1
+330,331,8.21,8,Akshara Brahma Yoga,30,english_meanings,1
+331,332,8.22,8,Akshara Brahma Yoga,36,english_meanings,0
+332,333,8.23,8,Akshara Brahma Yoga,30,english_meanings,0
+333,334,8.24,8,Akshara Brahma Yoga,32,english_meanings,1
+334,335,8.25,8,Akshara Brahma Yoga,29,english_meanings,1
+335,336,8.26,8,Akshara Brahma Yoga,25,english_meanings,1
+336,337,8.27,8,Akshara Brahma Yoga,27,english_meanings,0
+337,338,8.28,8,Akshara Brahma Yoga,45,english_meanings,1
+338,339,9.1,9,Raja Vidya Yoga,35,english_meanings,1
+339,340,9.2,9,Raja Vidya Yoga,31,english_meanings,1
+340,341,9.3,9,Raja Vidya Yoga,28,english_meanings,0
+341,342,9.4,9,Raja Vidya Yoga,28,english_meanings,1
+342,343,9.5,9,Raja Vidya Yoga,33,english_meanings,1
+343,344,9.6,9,Raja Vidya Yoga,22,english_meanings,1
+344,345,9.7,9,Raja Vidya Yoga,39,english_meanings,0
+345,346,9.8,9,Raja Vidya Yoga,22,english_meanings,1
+346,347,9.9,9,Raja Vidya Yoga,19,english_meanings,0
+347,348,9.10,9,Raja Vidya Yoga,34,english_meanings,0
+348,349,9.11,9,Raja Vidya Yoga,22,english_meanings,1
+349,350,9.12,9,Raja Vidya Yoga,24,english_meanings,1
+350,351,9.13,9,Raja Vidya Yoga,35,english_meanings,0
+351,352,9.14,9,Raja Vidya Yoga,27,english_meanings,1
+352,353,9.15,9,Raja Vidya Yoga,27,english_meanings,1
+353,354,9.16,9,Raja Vidya Yoga,26,english_meanings,1
+354,355,9.17,9,Raja Vidya Yoga,43,english_meanings,1
+355,356,9.18,9,Raja Vidya Yoga,25,english_meanings,1
+356,357,9.19,9,Raja Vidya Yoga,26,english_meanings,0
+357,358,9.20,9,Raja Vidya Yoga,56,english_meanings,1
+358,359,9.21,9,Raja Vidya Yoga,45,english_meanings,1
+359,360,9.22,9,Raja Vidya Yoga,25,english_meanings,1
+360,361,9.23,9,Raja Vidya Yoga,28,english_meanings,0
+361,362,9.24,9,Raja Vidya Yoga,33,english_meanings,1
+362,363,9.25,9,Raja Vidya Yoga,34,english_meanings,1
+363,364,9.26,9,Raja Vidya Yoga,26,english_meanings,1
+364,365,9.27,9,Raja Vidya Yoga,40,english_meanings,0
+365,366,9.28,9,Raja Vidya Yoga,34,english_meanings,1
+366,367,9.29,9,Raja Vidya Yoga,37,english_meanings,1
+367,368,9.30,9,Raja Vidya Yoga,26,english_meanings,1
+368,369,9.31,9,Raja Vidya Yoga,25,english_meanings,0
+369,370,9.32,9,Raja Vidya Yoga,33,english_meanings,0
+370,371,9.33,9,Raja Vidya Yoga,26,english_meanings,1
+371,372,9.34,9,Raja Vidya Yoga,37,english_meanings,1
+372,373,10.1,10,Vibhooti Yoga,33,english_meanings,1
+373,374,10.2,10,Vibhooti Yoga,31,english_meanings,1
+374,375,10.3,10,Vibhooti Yoga,31,english_meanings,1
+375,376,10.4,10,Vibhooti Yoga,27,english_meanings,1
+376,377,10.5,10,Vibhooti Yoga,26,english_meanings,1
+377,378,10.6,10,Vibhooti Yoga,26,english_meanings,1
+378,379,10.7,10,Vibhooti Yoga,30,english_meanings,1
+379,380,10.8,10,Vibhooti Yoga,26,english_meanings,1
+380,381,10.9,10,Vibhooti Yoga,42,english_meanings,1
+381,382,10.10,10,Vibhooti Yoga,25,english_meanings,1
+382,383,10.11,10,Vibhooti Yoga,24,english_meanings,1
+383,384,10.12,10,Vibhooti Yoga,27,english_meanings,0
+384,385,10.13,10,Vibhooti Yoga,30,english_meanings,0
+385,386,10.14,10,Vibhooti Yoga,39,english_meanings,0
+386,387,10.15,10,Vibhooti Yoga,30,english_meanings,1
+387,388,10.16,10,Vibhooti Yoga,29,english_meanings,1
+388,389,10.17,10,Vibhooti Yoga,33,english_meanings,1
+389,390,10.18,10,Vibhooti Yoga,33,english_meanings,0
+390,391,10.19,10,Vibhooti Yoga,34,english_meanings,1
+391,392,10.20,10,Vibhooti Yoga,30,english_meanings,0
+392,393,10.21,10,Vibhooti Yoga,34,english_meanings,0
+393,394,10.22,10,Vibhooti Yoga,38,english_meanings,1
+394,395,10.23,10,Vibhooti Yoga,53,english_meanings,0
+395,396,10.24,10,Vibhooti Yoga,35,english_meanings,0
+396,397,10.25,10,Vibhooti Yoga,40,english_meanings,0
+397,398,10.26,10,Vibhooti Yoga,35,english_meanings,0
+398,399,10.27,10,Vibhooti Yoga,36,english_meanings,1
+399,400,10.28,10,Vibhooti Yoga,47,english_meanings,0
+400,401,10.29,10,Vibhooti Yoga,39,english_meanings,1
+401,402,10.30,10,Vibhooti Yoga,28,english_meanings,1
+402,403,10.31,10,Vibhooti Yoga,37,english_meanings,1
+403,404,10.32,10,Vibhooti Yoga,25,english_meanings,1
+404,405,10.33,10,Vibhooti Yoga,29,english_meanings,1
+405,406,10.34,10,Vibhooti Yoga,31,english_meanings,1
+406,407,10.35,10,Vibhooti Yoga,41,english_meanings,1
+407,408,10.36,10,Vibhooti Yoga,31,english_meanings,1
+408,409,10.37,10,Vibhooti Yoga,50,english_meanings,0
+409,410,10.38,10,Vibhooti Yoga,32,english_meanings,1
+410,411,10.39,10,Vibhooti Yoga,28,english_meanings,0
+411,412,10.40,10,Vibhooti Yoga,36,english_meanings,0
+412,413,10.41,10,Vibhooti Yoga,23,english_meanings,1
+413,414,10.42,10,Vibhooti Yoga,27,english_meanings,0
+414,415,11.1,11,Vishwaroopa Darshana Yoga,28,english_meanings,0
+415,416,11.2,11,Vishwaroopa Darshana Yoga,26,english_meanings,1
+416,417,11.3,11,Vishwaroopa Darshana Yoga,26,english_meanings,0
+417,418,11.4,11,Vishwaroopa Darshana Yoga,28,english_meanings,1
+418,419,11.5,11,Vishwaroopa Darshana Yoga,27,english_meanings,0
+419,420,11.6,11,Vishwaroopa Darshana Yoga,58,english_meanings,0
+420,421,11.7,11,Vishwaroopa Darshana Yoga,34,english_meanings,0
+421,422,11.8,11,Vishwaroopa Darshana Yoga,28,english_meanings,1
+422,423,11.9,11,Vishwaroopa Darshana Yoga,25,english_meanings,0
+423,424,11.10,11,Vishwaroopa Darshana Yoga,20,english_meanings,1
+424,425,11.11,11,Vishwaroopa Darshana Yoga,21,english_meanings,1
+425,426,11.12,11,Vishwaroopa Darshana Yoga,26,english_meanings,1
+426,427,11.13,11,Vishwaroopa Darshana Yoga,26,english_meanings,0
+427,428,11.14,11,Vishwaroopa Darshana Yoga,32,english_meanings,0
+428,429,11.15,11,Vishwaroopa Darshana Yoga,40,english_meanings,0
+429,430,11.16,11,Vishwaroopa Darshana Yoga,36,english_meanings,1
+430,431,11.17,11,Vishwaroopa Darshana Yoga,41,english_meanings,1
+431,432,11.18,11,Vishwaroopa Darshana Yoga,40,english_meanings,1
+432,433,11.19,11,Vishwaroopa Darshana Yoga,25,transliteration_fallback,0
+433,434,11.20,11,Vishwaroopa Darshana Yoga,35,english_meanings,1
+434,435,11.21,11,Vishwaroopa Darshana Yoga,37,english_meanings,1
+435,436,11.22,11,Vishwaroopa Darshana Yoga,65,english_meanings,0
+436,437,11.23,11,Vishwaroopa Darshana Yoga,32,english_meanings,1
+437,438,11.24,11,Vishwaroopa Darshana Yoga,35,english_meanings,1
+438,439,11.25,11,Vishwaroopa Darshana Yoga,37,english_meanings,1
+439,440,11.26,11,Vishwaroopa Darshana Yoga,57,english_meanings,0
+440,441,11.27,11,Vishwaroopa Darshana Yoga,24,english_meanings,1
+441,442,11.28,11,Vishwaroopa Darshana Yoga,25,english_meanings,1
+442,443,11.29,11,Vishwaroopa Darshana Yoga,26,english_meanings,1
+443,444,11.30,11,Vishwaroopa Darshana Yoga,33,english_meanings,1
+444,445,11.31,11,Vishwaroopa Darshana Yoga,31,english_meanings,1
+445,446,11.32,11,Vishwaroopa Darshana Yoga,42,english_meanings,1
+446,447,11.33,11,Vishwaroopa Darshana Yoga,34,english_meanings,0
+447,448,11.34,11,Vishwaroopa Darshana Yoga,41,english_meanings,0
+448,449,11.35,11,Vishwaroopa Darshana Yoga,41,english_meanings,0
+449,450,11.36,11,Vishwaroopa Darshana Yoga,47,english_meanings,0
+450,451,11.37,11,Vishwaroopa Darshana Yoga,52,english_meanings,1
+451,452,11.38,11,Vishwaroopa Darshana Yoga,45,english_meanings,1
+452,453,11.39,11,Vishwaroopa Darshana Yoga,64,english_meanings,1
+453,454,11.40,11,Vishwaroopa Darshana Yoga,44,english_meanings,1
+454,455,11.41,11,Vishwaroopa Darshana Yoga,48,english_meanings,0
+455,456,11.42,11,Vishwaroopa Darshana Yoga,49,english_meanings,1
+456,457,11.43,11,Vishwaroopa Darshana Yoga,45,english_meanings,1
+457,458,11.44,11,Vishwaroopa Darshana Yoga,39,english_meanings,1
+458,459,11.45,11,Vishwaroopa Darshana Yoga,40,english_meanings,1
+459,460,11.46,11,Vishwaroopa Darshana Yoga,31,english_meanings,1
+460,461,11.47,11,Vishwaroopa Darshana Yoga,41,english_meanings,0
+461,462,11.48,11,Vishwaroopa Darshana Yoga,51,english_meanings,1
+462,463,11.49,11,Vishwaroopa Darshana Yoga,32,english_meanings,1
+463,464,11.50,11,Vishwaroopa Darshana Yoga,42,english_meanings,0
+464,465,11.51,11,Vishwaroopa Darshana Yoga,30,english_meanings,0
+465,466,11.52,11,Vishwaroopa Darshana Yoga,31,english_meanings,1
+466,467,11.53,11,Vishwaroopa Darshana Yoga,35,english_meanings,1
+467,468,11.54,11,Vishwaroopa Darshana Yoga,36,english_meanings,0
+468,469,11.55,11,Vishwaroopa Darshana Yoga,34,english_meanings,0
+469,470,12.1,12,Bhakti Yoga,35,english_meanings,0
+470,471,12.2,12,Bhakti Yoga,30,english_meanings,1
+471,472,12.3,12,Bhakti Yoga,58,english_meanings,1
+472,473,12.4,12,Bhakti Yoga,19,english_meanings,1
+473,474,12.5,12,Bhakti Yoga,30,english_meanings,1
+474,475,12.6,12,Bhakti Yoga,25,english_meanings,1
+475,476,12.7,12,Bhakti Yoga,39,english_meanings,0
+476,477,12.8,12,Bhakti Yoga,21,english_meanings,1
+477,478,12.9,12,Bhakti Yoga,32,english_meanings,0
+478,479,12.10,12,Bhakti Yoga,23,english_meanings,1
+479,480,12.11,12,Bhakti Yoga,31,english_meanings,1
+480,481,12.12,12,Bhakti Yoga,27,english_meanings,1
+481,482,12.13,12,Bhakti Yoga,30,english_meanings,1
+482,483,12.14,12,Bhakti Yoga,27,english_meanings,1
+483,484,12.15,12,Bhakti Yoga,27,english_meanings,1
+484,485,12.16,12,Bhakti Yoga,32,english_meanings,1
+485,486,12.17,12,Bhakti Yoga,35,english_meanings,1
+486,487,12.18,12,Bhakti Yoga,39,english_meanings,1
+487,488,12.19,12,Bhakti Yoga,36,english_meanings,1
+488,489,12.20,12,Bhakti Yoga,28,english_meanings,1
+489,490,13.1,13,Ksetra Ksetrajna Vibhaaga Yoga,44,english_meanings,0
+490,491,13.2,13,Ksetra Ksetrajna Vibhaaga Yoga,45,english_meanings,0
+491,492,13.3,13,Ksetra Ksetrajna Vibhaaga Yoga,41,english_meanings,1
+492,493,13.4,13,Ksetra Ksetrajna Vibhaaga Yoga,35,english_meanings,1
+493,494,13.5,13,Ksetra Ksetrajna Vibhaaga Yoga,29,english_meanings,1
+494,495,13.6,13,Ksetra Ksetrajna Vibhaaga Yoga,37,english_meanings,1
+495,496,13.7,13,Ksetra Ksetrajna Vibhaaga Yoga,26,english_meanings,1
+496,497,13.8,13,Ksetra Ksetrajna Vibhaaga Yoga,33,english_meanings,1
+497,498,13.9,13,Ksetra Ksetrajna Vibhaaga Yoga,27,english_meanings,1
+498,499,13.10,13,Ksetra Ksetrajna Vibhaaga Yoga,27,english_meanings,1
+499,500,13.11,13,Ksetra Ksetrajna Vibhaaga Yoga,19,english_meanings,1
+500,501,13.12,13,Ksetra Ksetrajna Vibhaaga Yoga,23,english_meanings,1
+501,502,13.13,13,Ksetra Ksetrajna Vibhaaga Yoga,34,english_meanings,1
+502,503,13.14,13,Ksetra Ksetrajna Vibhaaga Yoga,21,english_meanings,1
+503,504,13.15,13,Ksetra Ksetrajna Vibhaaga Yoga,43,english_meanings,1
+504,505,13.16,13,Ksetra Ksetrajna Vibhaaga Yoga,31,english_meanings,1
+505,506,13.17,13,Ksetra Ksetrajna Vibhaaga Yoga,33,english_meanings,1
+506,507,13.18,13,Ksetra Ksetrajna Vibhaaga Yoga,40,english_meanings,1
+507,508,13.19,13,Ksetra Ksetrajna Vibhaaga Yoga,31,english_meanings,1
+508,509,13.20,13,Ksetra Ksetrajna Vibhaaga Yoga,33,english_meanings,1
+509,510,13.21,13,Ksetra Ksetrajna Vibhaaga Yoga,33,english_meanings,1
+510,511,13.22,13,Ksetra Ksetrajna Vibhaaga Yoga,44,english_meanings,1
+511,512,13.23,13,Ksetra Ksetrajna Vibhaaga Yoga,34,english_meanings,1
+512,513,13.24,13,Ksetra Ksetrajna Vibhaaga Yoga,28,english_meanings,1
+513,514,13.25,13,Ksetra Ksetrajna Vibhaaga Yoga,38,english_meanings,1
+514,515,13.26,13,Ksetra Ksetrajna Vibhaaga Yoga,35,english_meanings,1
+515,516,13.27,13,Ksetra Ksetrajna Vibhaaga Yoga,29,english_meanings,1
+516,517,13.28,13,Ksetra Ksetrajna Vibhaaga Yoga,23,english_meanings,1
+517,518,13.29,13,Ksetra Ksetrajna Vibhaaga Yoga,29,english_meanings,1
+518,519,13.30,13,Ksetra Ksetrajna Vibhaaga Yoga,22,english_meanings,1
+519,520,13.31,13,Ksetra Ksetrajna Vibhaaga Yoga,25,english_meanings,1
+520,521,13.32,13,Ksetra Ksetrajna Vibhaaga Yoga,37,english_meanings,0
+521,522,13.33,13,Ksetra Ksetrajna Vibhaaga Yoga,27,english_meanings,1
+522,523,13.34,13,Ksetra Ksetrajna Vibhaaga Yoga,28,english_meanings,0
+523,524,13.35,13,Ksetra Ksetrajna Vibhaaga Yoga,33,english_meanings,1
+524,525,14.1,14,Gunatraya Vibhaga Yoga,26,english_meanings,1
+525,526,14.2,14,Gunatraya Vibhaga Yoga,33,english_meanings,1
+526,527,14.3,14,Gunatraya Vibhaga Yoga,35,english_meanings,0
+527,528,14.4,14,Gunatraya Vibhaga Yoga,30,english_meanings,0
+528,529,14.5,14,Gunatraya Vibhaga Yoga,29,english_meanings,1
+529,530,14.6,14,Gunatraya Vibhaga Yoga,30,english_meanings,0
+530,531,14.7,14,Gunatraya Vibhaga Yoga,33,english_meanings,0
+531,532,14.8,14,Gunatraya Vibhaga Yoga,31,english_meanings,0
+532,533,14.9,14,Gunatraya Vibhaga Yoga,31,english_meanings,0
+533,534,14.10,14,Gunatraya Vibhaga Yoga,44,english_meanings,0
+534,535,14.11,14,Gunatraya Vibhaga Yoga,23,english_meanings,1
+535,536,14.12,14,Gunatraya Vibhaga Yoga,34,english_meanings,0
+536,537,14.13,14,Gunatraya Vibhaga Yoga,29,english_meanings,0
+537,538,14.14,14,Gunatraya Vibhaga Yoga,26,english_meanings,1
+538,539,14.15,14,Gunatraya Vibhaga Yoga,29,english_meanings,1
+539,540,14.16,14,Gunatraya Vibhaga Yoga,23,english_meanings,1
+540,541,14.17,14,Gunatraya Vibhaga Yoga,29,english_meanings,1
+541,542,14.18,14,Gunatraya Vibhaga Yoga,36,english_meanings,1
+542,543,14.19,14,Gunatraya Vibhaga Yoga,31,english_meanings,1
+543,544,14.20,14,Gunatraya Vibhaga Yoga,28,english_meanings,1
+544,545,14.21,14,Gunatraya Vibhaga Yoga,31,english_meanings,0
+545,546,14.22,14,Gunatraya Vibhaga Yoga,32,english_meanings,0
+546,547,14.23,14,Gunatraya Vibhaga Yoga,32,english_meanings,1
+547,548,14.24,14,Gunatraya Vibhaga Yoga,25,english_meanings,1
+548,549,14.25,14,Gunatraya Vibhaga Yoga,31,english_meanings,1
+549,550,14.26,14,Gunatraya Vibhaga Yoga,27,english_meanings,1
+550,551,14.27,14,Gunatraya Vibhaga Yoga,31,english_meanings,1
+551,552,15.1,15,Purushottama Yoga,36,english_meanings,1
+552,553,15.2,15,Purushottama Yoga,32,english_meanings,1
+553,554,15.3,15,Purushottama Yoga,38,english_meanings,1
+554,555,15.4,15,Purushottama Yoga,33,english_meanings,1
+555,556,15.5,15,Purushottama Yoga,45,english_meanings,1
+556,557,15.6,15,Purushottama Yoga,25,english_meanings,1
+557,558,15.7,15,Purushottama Yoga,26,english_meanings,1
+558,559,15.8,15,Purushottama Yoga,29,english_meanings,1
+559,560,15.9,15,Purushottama Yoga,23,english_meanings,1
+560,561,15.10,15,Purushottama Yoga,31,english_meanings,1
+561,562,15.11,15,Purushottama Yoga,37,english_meanings,1
+562,563,15.12,15,Purushottama Yoga,27,english_meanings,1
+563,564,15.13,15,Purushottama Yoga,26,english_meanings,1
+564,565,15.14,15,Purushottama Yoga,28,english_meanings,1
+565,566,15.15,15,Purushottama Yoga,51,english_meanings,1
+566,567,15.16,15,Purushottama Yoga,34,english_meanings,1
+567,568,15.17,15,Purushottama Yoga,27,english_meanings,1
+568,569,15.18,15,Purushottama Yoga,40,english_meanings,1
+569,570,15.19,15,Purushottama Yoga,33,english_meanings,0
+570,571,15.20,15,Purushottama Yoga,41,english_meanings,0
+571,572,16.1,16,Daivasura Sampad Vibhaga Yoga,37,english_meanings,1
+572,573,16.2,16,Daivasura Sampad Vibhaga Yoga,39,english_meanings,1
+573,574,16.3,16,Daivasura Sampad Vibhaga Yoga,30,english_meanings,1
+574,575,16.4,16,Daivasura Sampad Vibhaga Yoga,33,english_meanings,0
+575,576,16.5,16,Daivasura Sampad Vibhaga Yoga,32,english_meanings,0
+576,577,16.6,16,Daivasura Sampad Vibhaga Yoga,35,english_meanings,0
+577,578,16.7,16,Daivasura Sampad Vibhaga Yoga,28,english_meanings,1
+578,579,16.8,16,Daivasura Sampad Vibhaga Yoga,26,english_meanings,1
+579,580,16.9,16,Daivasura Sampad Vibhaga Yoga,21,english_meanings,1
+580,581,16.10,16,Daivasura Sampad Vibhaga Yoga,35,english_meanings,1
+581,582,16.11,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,1
+582,583,16.12,16,Daivasura Sampad Vibhaga Yoga,29,english_meanings,1
+583,584,16.13,16,Daivasura Sampad Vibhaga Yoga,21,english_meanings,1
+584,585,16.14,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,1
+585,586,16.15,16,Daivasura Sampad Vibhaga Yoga,59,english_meanings,1
+586,587,16.16,16,Daivasura Sampad Vibhaga Yoga,30,english_meanings,1
+587,588,16.17,16,Daivasura Sampad Vibhaga Yoga,33,english_meanings,1
+588,589,16.18,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,1
+589,590,16.19,16,Daivasura Sampad Vibhaga Yoga,36,english_meanings,1
+590,591,16.20,16,Daivasura Sampad Vibhaga Yoga,31,english_meanings,0
+591,592,16.21,16,Daivasura Sampad Vibhaga Yoga,21,english_meanings,1
+592,593,16.22,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,0
+593,594,16.23,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,1
+594,595,16.24,16,Daivasura Sampad Vibhaga Yoga,25,english_meanings,1
+595,596,17.1,17,Sraddhatraya Vibhaga Yoga,28,english_meanings,0
+596,597,17.2,17,Sraddhatraya Vibhaga Yoga,43,english_meanings,1
+597,598,17.3,17,Sraddhatraya Vibhaga Yoga,39,english_meanings,0
+598,599,17.4,17,Sraddhatraya Vibhaga Yoga,52,english_meanings,1
+599,600,17.5,17,Sraddhatraya Vibhaga Yoga,31,english_meanings,1
+600,601,17.6,17,Sraddhatraya Vibhaga Yoga,28,english_meanings,1
+601,602,17.7,17,Sraddhatraya Vibhaga Yoga,23,english_meanings,1
+602,603,17.8,17,Sraddhatraya Vibhaga Yoga,30,english_meanings,1
+603,604,17.9,17,Sraddhatraya Vibhaga Yoga,25,english_meanings,1
+604,605,17.10,17,Sraddhatraya Vibhaga Yoga,27,english_meanings,1
+605,606,17.11,17,Sraddhatraya Vibhaga Yoga,34,english_meanings,1
+606,607,17.12,17,Sraddhatraya Vibhaga Yoga,36,english_meanings,0
+607,608,17.13,17,Sraddhatraya Vibhaga Yoga,39,english_meanings,1
+608,609,17.14,17,Sraddhatraya Vibhaga Yoga,34,english_meanings,1
+609,610,17.15,17,Sraddhatraya Vibhaga Yoga,28,english_meanings,1
+610,611,17.16,17,Sraddhatraya Vibhaga Yoga,26,english_meanings,1
+611,612,17.17,17,Sraddhatraya Vibhaga Yoga,32,english_meanings,1
+612,613,17.18,17,Sraddhatraya Vibhaga Yoga,35,english_meanings,1
+613,614,17.19,17,Sraddhatraya Vibhaga Yoga,37,english_meanings,1
+614,615,17.20,17,Sraddhatraya Vibhaga Yoga,42,english_meanings,1
+615,616,17.21,17,Sraddhatraya Vibhaga Yoga,29,english_meanings,1
+616,617,17.22,17,Sraddhatraya Vibhaga Yoga,35,english_meanings,1
+617,618,17.23,17,Sraddhatraya Vibhaga Yoga,37,english_meanings,1
+618,619,17.24,17,Sraddhatraya Vibhaga Yoga,33,english_meanings,1
+619,620,17.25,17,Sraddhatraya Vibhaga Yoga,33,english_meanings,1
+620,621,17.26,17,Sraddhatraya Vibhaga Yoga,42,english_meanings,0
+621,622,17.27,17,Sraddhatraya Vibhaga Yoga,35,english_meanings,1
+622,623,17.28,17,Sraddhatraya Vibhaga Yoga,37,english_meanings,0
+623,624,18.1,18,Moksha Sanyaas Yoga,49,english_meanings,0
+624,625,18.2,18,Moksha Sanyaas Yoga,48,english_meanings,1
+625,626,18.3,18,Moksha Sanyaas Yoga,26,english_meanings,1
+626,627,18.4,18,Moksha Sanyaas Yoga,41,english_meanings,1
+627,628,18.5,18,Moksha Sanyaas Yoga,28,english_meanings,1
+628,629,18.6,18,Moksha Sanyaas Yoga,29,english_meanings,0
+629,630,18.7,18,Moksha Sanyaas Yoga,27,english_meanings,1
+630,631,18.8,18,Moksha Sanyaas Yoga,47,english_meanings,1
+631,632,18.9,18,Moksha Sanyaas Yoga,38,english_meanings,0
+632,633,18.10,18,Moksha Sanyaas Yoga,38,english_meanings,1
+633,634,18.11,18,Moksha Sanyaas Yoga,49,english_meanings,1
+634,635,18.12,18,Moksha Sanyaas Yoga,35,english_meanings,1
+635,636,18.13,18,Moksha Sanyaas Yoga,28,english_meanings,1
+636,637,18.14,18,Moksha Sanyaas Yoga,29,english_meanings,1
+637,638,18.15,18,Moksha Sanyaas Yoga,22,english_meanings,1
+638,639,18.16,18,Moksha Sanyaas Yoga,24,english_meanings,1
+639,640,18.17,18,Moksha Sanyaas Yoga,30,english_meanings,1
+640,641,18.18,18,Moksha Sanyaas Yoga,33,english_meanings,1
+641,642,18.19,18,Moksha Sanyaas Yoga,40,english_meanings,1
+642,643,18.20,18,Moksha Sanyaas Yoga,29,english_meanings,1
+643,644,18.21,18,Moksha Sanyaas Yoga,24,english_meanings,1
+644,645,18.22,18,Moksha Sanyaas Yoga,36,english_meanings,1
+645,646,18.23,18,Moksha Sanyaas Yoga,31,english_meanings,1
+646,647,18.24,18,Moksha Sanyaas Yoga,26,english_meanings,1
+647,648,18.25,18,Moksha Sanyaas Yoga,32,english_meanings,1
+648,649,18.26,18,Moksha Sanyaas Yoga,31,english_meanings,1
+649,650,18.27,18,Moksha Sanyaas Yoga,28,english_meanings,1
+650,651,18.28,18,Moksha Sanyaas Yoga,39,english_meanings,1
+651,652,18.29,18,Moksha Sanyaas Yoga,28,english_meanings,0
+652,653,18.30,18,Moksha Sanyaas Yoga,39,english_meanings,1
+653,654,18.31,18,Moksha Sanyaas Yoga,34,english_meanings,0
+654,655,18.32,18,Moksha Sanyaas Yoga,34,english_meanings,0
+655,656,18.33,18,Moksha Sanyaas Yoga,37,english_meanings,0
+656,657,18.34,18,Moksha Sanyaas Yoga,38,english_meanings,0
+657,658,18.35,18,Moksha Sanyaas Yoga,35,english_meanings,0
+658,659,18.36,18,Moksha Sanyaas Yoga,68,english_meanings,0
+659,660,18.37,18,Moksha Sanyaas Yoga,29,english_meanings,1
+660,661,18.38,18,Moksha Sanyaas Yoga,33,english_meanings,1
+661,662,18.39,18,Moksha Sanyaas Yoga,32,english_meanings,1
+662,663,18.40,18,Moksha Sanyaas Yoga,37,english_meanings,1
+663,664,18.41,18,Moksha Sanyaas Yoga,42,english_meanings,0
+664,665,18.42,18,Moksha Sanyaas Yoga,35,english_meanings,1
+665,666,18.43,18,Moksha Sanyaas Yoga,34,english_meanings,1
+666,667,18.44,18,Moksha Sanyaas Yoga,37,english_meanings,1
+667,668,18.45,18,Moksha Sanyaas Yoga,23,english_meanings,1
+668,669,18.46,18,Moksha Sanyaas Yoga,34,english_meanings,1
+669,670,18.47,18,Moksha Sanyaas Yoga,35,english_meanings,1
+670,671,18.48,18,Moksha Sanyaas Yoga,35,english_meanings,0
+671,672,18.49,18,Moksha Sanyaas Yoga,30,english_meanings,1
+672,673,18.50,18,Moksha Sanyaas Yoga,29,english_meanings,0
+673,674,18.51,18,Moksha Sanyaas Yoga,29,english_meanings,1
+674,675,18.52,18,Moksha Sanyaas Yoga,25,english_meanings,1
+675,676,18.53,18,Moksha Sanyaas Yoga,25,english_meanings,1
+676,677,18.54,18,Moksha Sanyaas Yoga,30,english_meanings,1
+677,678,18.55,18,Moksha Sanyaas Yoga,26,english_meanings,1
+678,679,18.56,18,Moksha Sanyaas Yoga,24,english_meanings,1
+679,680,18.57,18,Moksha Sanyaas Yoga,32,english_meanings,1
+680,681,18.58,18,Moksha Sanyaas Yoga,27,english_meanings,1
+681,682,18.59,18,Moksha Sanyaas Yoga,26,english_meanings,1
+682,683,18.60,18,Moksha Sanyaas Yoga,39,english_meanings,0
+683,684,18.61,18,Moksha Sanyaas Yoga,30,english_meanings,0
+684,685,18.62,18,Moksha Sanyaas Yoga,29,english_meanings,0
+685,686,18.63,18,Moksha Sanyaas Yoga,26,english_meanings,1
+686,687,18.64,18,Moksha Sanyaas Yoga,27,english_meanings,1
+687,688,18.65,18,Moksha Sanyaas Yoga,32,english_meanings,1
+688,689,18.66,18,Moksha Sanyaas Yoga,28,english_meanings,1
+689,690,18.67,18,Moksha Sanyaas Yoga,52,english_meanings,1
+690,691,18.68,18,Moksha Sanyaas Yoga,27,english_meanings,1
+691,692,18.69,18,Moksha Sanyaas Yoga,28,english_meanings,1
+692,693,18.70,18,Moksha Sanyaas Yoga,24,english_meanings,1
+693,694,18.71,18,Moksha Sanyaas Yoga,25,english_meanings,1
+694,695,18.72,18,Moksha Sanyaas Yoga,29,english_meanings,0
+695,696,18.73,18,Moksha Sanyaas Yoga,35,english_meanings,0
+696,697,18.74,18,Moksha Sanyaas Yoga,29,english_meanings,0
+697,698,18.75,18,Moksha Sanyaas Yoga,32,english_meanings,0
+698,699,18.76,18,Moksha Sanyaas Yoga,22,english_meanings,0
+699,700,18.77,18,Moksha Sanyaas Yoga,27,english_meanings,0
+700,701,18.78,18,Moksha Sanyaas Yoga,38,english_meanings,0

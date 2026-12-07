@@ -8,3 +8,4 @@ datasets
 pytest
 tqdm
 requests
+mlflow

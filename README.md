@@ -194,3 +194,66 @@ gita-sage/
 - [Embedding Pipeline](docs/embedding.md)
 - [Semantic Retrieval](docs/retrieval.md)
 - [Answer Synthesis](docs/generation.md)
+
+## 14. Experimental Evaluation
+
+GitaSage includes experiments covering clustering, retrieval error analysis, similarity metric ablation and a PyTorch neural retrieval experiment.
+
+Detailed methodology, results and limitations are documented in [`docs/experiments.md`](docs/experiments.md).
+
+| Experiment | Main Result |
+|---|---|
+| KMeans clustering | Best silhouette score: 0.114526 at K=2 |
+| Retrieval error analysis | 38 relevant verses missed across 15 queries |
+| Cosine vs Euclidean | Identical retrieval metrics on normalized embeddings |
+| PyTorch projection | Underperformed the MiniLM baseline |
+
+The MiniLM model remains the selected retrieval baseline.
+
+## 15. MLflow Tracking
+
+MLflow was used to track five experiment runs under `GitaSage_Experiments`.
+
+Tracked runs include KMeans clustering, cosine ablation, Euclidean ablation, MiniLM baseline and PyTorch projection.
+
+The local tracking database is `mlflow.db` and is excluded from Git.
+
+Start the MLflow interface from the project root:
+
+```bash
+mlflow ui --backend-store-uri sqlite:///mlflow.db
+```
+
+## 16. Docker Containerization
+
+Docker configuration is provided through `Dockerfile`, `.dockerignore` and `scripts/docker-entrypoint.sh`.
+
+Build and run commands:
+
+```bash
+docker build -t gitasage .
+docker run --rm -it gitasage
+```
+
+**Validation status:** Docker configuration has been prepared. An actual Docker image build and runtime test remain pending because Docker is unavailable in the Google Colab environment.
+
+## 17. Sample CLI Usage
+
+Run GitaSage from the project root:
+
+```bash
+PYTHONPATH=src python -m gitasage.cli
+```
+
+The application accepts a user question and retrieves relevant Bhagavad Gita verses using semantic similarity.
+
+The current answer synthesis is evidence-based and deterministic. Experimental generative functionality is separate from the primary retrieval workflow.
+
+## 18. Evaluation Limitations and Future Work
+
+- The retrieval benchmark contains 15 development queries and is not an independent external test set.
+- Some relevant verses fall outside the top-five retrieval cutoff.
+- KMeans produced a low silhouette score, indicating weak cluster separation.
+- The PyTorch projection experiment did not outperform the MiniLM baseline.
+- Docker configuration still requires an external build and runtime validation.
+- Further evaluation should use a larger independently curated benchmark and additional relevance judgments.

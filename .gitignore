@@ -32,3 +32,11 @@ results/*
 # System files
 .DS_Store
 Thumbs.db
+
+# MLflow tracking database and local runs
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+# Local model caches
+.cache/
