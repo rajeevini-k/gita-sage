@@ -1,0 +1,2 @@
+representation,query_count,precision_at_5,recall_at_5,mrr
+English_v1_revised_15_queries,15,0.52,0.5103174603174604,0.9

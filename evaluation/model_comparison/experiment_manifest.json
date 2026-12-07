@@ -1,0 +1,13 @@
+{
+    "experiment": "MiniLM vs BGE embedding comparison",
+    "benchmark": "expanded_ground_truth_v3.csv",
+    "query_count": 15,
+    "top_k": 5,
+    "baseline_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "alternative_model": "BAAI/bge-base-en-v1.5",
+    "baseline_dimensions": 384,
+    "alternative_dimensions": 768,
+    "selected_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "selection_reason": "Higher Precision@5, Recall@5 and MRR on the development benchmark",
+    "evaluation_note": "Development benchmark; relevance judgments partly informed by retrieval diagnostics."
+}

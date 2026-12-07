@@ -1,0 +1,16 @@
+query_id,query,relevant_verses,topic
+Q001,How can I control my anger and emotions?,"['2.62', '2.63', '3.37', '4.10', '5.23', '5.26', '16.21']",anger_and_emotional_control
+Q002,How should I perform my duties without worrying about results?,"['2.47', '2.49', '3.8', '3.9', '3.20', '3.35', '18.47']",duty_and_detachment
+Q003,How can I train my mind and achieve self-control?,"['2.60', '2.64', '3.43', '6.10', '6.12', '6.14', '6.18']",mind_control
+Q004,How can I reduce attachment and aversion?,"['2.64', '3.34', '13.10', '18.23']",attachment_and_detachment
+Q005,How can I remain balanced in happiness and distress?,"['2.14', '2.15', '2.38', '2.56', '5.20', '6.7']",equanimity_and_emotions
+Q006,How does devotion to Krishna guide a person?,"['6.47', '9.29', '10.8', '7.21']",devotion_and_surrender
+Q007,What role does faith play in spiritual practice?,"['7.21', '17.3', '6.47']",faith_and_spiritual_practice
+Q008,What is the role of spiritual knowledge and wisdom?,"['2.39', '5.17', '6.8', '13.12']",knowledge_and_wisdom
+Q009,How should I act without attachment to results?,"['2.47', '3.9', '3.19', '18.23']",selfless_action
+Q010,What qualities demonstrate compassion and virtue?,"['10.4', '10.5', '16.2']",compassion_and_virtue
+Q011,How should I respond to fear and anxiety?,"['12.15', '2.14', '2.15', '2.56']",fear_and_anxiety
+Q012,How can I control my senses and avoid attachment?,"['2.60', '2.64', '3.34']",sense_control
+Q013,What does the Gita teach about action and inaction?,"['4.17', '4.18', '3.8']",action_and_inaction
+Q014,How can a person develop inner peace?,"['2.66', '5.21', '6.7', '12.15']",inner_peace
+Q015,How can I develop a steady and undisturbed mind?,"['2.56', '5.20', '6.7', '6.8']",mental_steadiness

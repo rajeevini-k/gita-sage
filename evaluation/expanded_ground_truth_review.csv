@@ -1,0 +1,13 @@
+query_id,query,topic,candidate_verses,candidate_count,missing_references,review_status
+Q004,How can I reduce attachment and aversion?,attachment_and_detachment,"2.56, 2.64, 3.34, 13.10, 18.23",5,,PENDING_MANUAL_REVIEW
+Q005,How can I remain balanced in happiness and distress?,equanimity_and_emotions,"2.14, 2.15, 2.38, 2.56, 5.20, 6.7",6,,PENDING_MANUAL_REVIEW
+Q006,How does devotion to Krishna guide a person?,devotion_and_surrender,"6.47, 9.29, 10.8, 7.21",4,,PENDING_MANUAL_REVIEW
+Q007,What role does faith play in spiritual practice?,faith_and_spiritual_practice,"7.21, 17.1, 17.3, 6.47",4,,PENDING_MANUAL_REVIEW
+Q008,What is the role of spiritual knowledge and wisdom?,knowledge_and_wisdom,"2.39, 5.17, 6.8, 13.12, 18.63",5,,PENDING_MANUAL_REVIEW
+Q009,How should I act without attachment to results?,selfless_action,"2.47, 3.9, 3.19, 4.14, 18.23",5,,PENDING_MANUAL_REVIEW
+Q010,What qualities demonstrate compassion and virtue?,compassion_and_virtue,"10.4, 10.5, 16.2",3,,PENDING_MANUAL_REVIEW
+Q011,How should I respond to fear and anxiety?,fear_and_anxiety,"12.15, 2.14, 2.15, 2.56, 18.30",5,,PENDING_MANUAL_REVIEW
+Q012,How can I control my senses and avoid attachment?,sense_control,"2.60, 2.64, 3.34, 6.8",4,,PENDING_MANUAL_REVIEW
+Q013,What does the Gita teach about action and inaction?,action_and_inaction,"4.17, 4.18, 2.47, 3.8",4,,PENDING_MANUAL_REVIEW
+Q014,How can a person develop inner peace?,inner_peace,"2.66, 5.21, 6.7, 12.15",4,,PENDING_MANUAL_REVIEW
+Q015,How can I develop a steady and undisturbed mind?,mental_steadiness,"2.56, 5.20, 6.7, 6.8",4,,PENDING_MANUAL_REVIEW

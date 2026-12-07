@@ -121,3 +121,32 @@ documented in the project configuration.
   are unavailable.
 - Retrieval quality depends on the source text and embedding model.
 - The current evaluation dataset is small and requires expansion.
+
+
+## 10. Alternative Embedding Model Experiment
+
+An alternative embedding model, `BAAI/bge-base-en-v1.5`, was evaluated.
+
+| Property | MiniLM baseline | BGE experiment |
+|---|---:|---:|
+| Model | `sentence-transformers/all-MiniLM-L6-v2` | `BAAI/bge-base-en-v1.5` |
+| Embedding dimensions | 384 | 768 |
+| Maximum sequence length | 256 | 512 |
+| Dataset records | 701 | 701 |
+| Device used | CPU | CPU |
+
+Both models generated normalized embeddings for the same 701 verse records.
+
+BGE artifacts were saved separately:
+
+- `verse_embeddings_bge_base_v1.npy`
+- `embedding_metadata_bge_base_v1.csv`
+- `embedding_manifest_bge_base_v1.json`
+
+These artifacts are experimental and do not replace the MiniLM baseline.
+
+The models were compared on the 15-query development benchmark. MiniLM achieved Precision@5 of 0.5200, Recall@5 of 0.5103, and MRR of 0.9000. BGE achieved 0.2133, 0.2190, and 0.3800 respectively.
+
+MiniLM therefore remains the selected model. The benchmark is development data, partly informed by retrieval diagnostics, rather than an independent held-out test set.
+
+Comparison files are stored under `evaluation/model_comparison/`.

@@ -133,7 +133,7 @@ The sentence-transformer model remains responsible for semantic representation a
 - Mean Reciprocal Rank
 - Relevance analysis
 
-The initial benchmark contains three manually annotated queries. Its metrics are preliminary.
+The project has an expanded 15-query development benchmark. It is used for retrieval analysis and model comparison. Some relevance judgments were informed by earlier retrieval diagnostics, so it is not an independent held-out test set.
 
 ### Answer Synthesis
 
@@ -159,7 +159,9 @@ The current evidence map is limited. Passing software tests does not prove that 
 - The manually curated evidence map covers only selected references.
 - Source word meanings are lexical glosses and may not convey every interpretive nuance.
 - The answer synthesis system does not independently verify theological interpretations.
-- Retrieval metrics use a small benchmark and are not generalizable performance guarantees.
+- The expanded 15-query benchmark is development data, not an independent held-out test set.
+- Some relevance judgments were added after inspecting retrieval results.
+- Retrieval metrics are not generalizable performance guarantees.
 
 ## 8. Implementation Status
 
@@ -169,7 +171,8 @@ The current evidence map is limited. Passing software tests does not prove that 
 | Preprocessing and validation | Implemented and tested |
 | Embedding generation | Implemented and tested |
 | Semantic retrieval | Implemented and tested |
-| Retrieval evaluation | Initial benchmark completed |
+| Retrieval evaluation | 15-query development benchmark completed |
+| Embedding model comparison | MiniLM selected over experimental BGE |
 | Evidence-based answer synthesis | Implemented and tested |
 | Interactive Python CLI | Implemented and tested |
 | Automated test suite | 45 tests passing |

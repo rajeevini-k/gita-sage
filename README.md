@@ -65,15 +65,21 @@ Dataset provenance, checksums, preprocessing, and validation are documented in [
 
 ## 6. Retrieval Evaluation
 
-The initial manually annotated benchmark contains three queries: anger, duty, and mind.
+The project retains its original three-query benchmark as a historical baseline and has expanded evaluation to 15 development queries covering multiple topics.
 
-| Metric | Initial result |
-|---|---:|
-| Precision@5 | 0.8000 |
-| Recall@5 | 0.5714 |
-| Mean Reciprocal Rank | 1.0000 |
+The expanded benchmark was used to compare two embedding models:
 
-These are preliminary results from a small benchmark and should not be treated as general performance estimates.
+| Metric | MiniLM | BGE |
+|---|---:|---:|
+| Precision@5 | 0.5200 | 0.2133 |
+| Recall@5 | 0.5103 | 0.2190 |
+| Mean Reciprocal Rank | 0.9000 | 0.3800 |
+
+The selected retrieval model remains `sentence-transformers/all-MiniLM-L6-v2`.
+
+**Evaluation limitation:** The 15-query benchmark is a development benchmark. Some relevance judgments were added after inspecting retrieval results. These metrics are useful for development comparisons but are not independent held-out test results or general performance guarantees.
+
+Detailed results and experiment artifacts are stored under `evaluation/`.
 
 ## 7. Answer Synthesis and Limitations
 
@@ -154,7 +160,7 @@ gita-sage/
 | 2 | Dataset acquisition, preprocessing, and validation | Complete |
 | 3 | English-focused embeddings and semantic retrieval | Complete |
 | 4 | Evidence-based answer synthesis and Python CLI | Implemented and tested |
-| 5 | Expanded evaluation and answer-quality analysis | Future improvement |
+| 5 | Expanded retrieval evaluation and embedding model comparison | Development evaluation completed; further validation needed |
 
 ## 12. Technical Documentation
 

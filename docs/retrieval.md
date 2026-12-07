@@ -70,20 +70,19 @@ The implementation validates:
 
 ## 5. Retrieval Evaluation Dataset
 
-The initial evaluation dataset contains three queries:
+The project maintains two evaluation stages:
 
-- Q001: Anger
-- Q002: Duty
-- Q003: Mind
+- Original benchmark: three queries covering anger, duty, and mind.
+- Expanded development benchmark: 15 queries covering anger, duty, mind control, attachment, equanimity, devotion, faith, knowledge, selfless action, compassion, fear, sense control, action and inaction, inner peace, and mental steadiness.
 
-Each query has seven manually selected relevant verse references.
+The expanded benchmark is stored in:
 
-The relevance judgements are initial project annotations.
-They are not exhaustive or authoritative interpretations.
+- `evaluation/expanded_ground_truth_v3.csv`
+- `evaluation/expanded_relevance_judgments_v2.csv`
 
-File:
+Relevance judgments are project annotations. They are not exhaustive or authoritative interpretations.
 
-evaluation/retrieval_ground_truth.csv
+Some expanded judgments were added after examining retrieval results. Therefore, the expanded benchmark is development data and should not be treated as an independent held-out test set.
 
 ## 6. Evaluation Metrics
 
@@ -155,17 +154,31 @@ The tests cover:
 
 ## 10. Limitations and Future Improvements
 
-The current evaluation uses only three queries.
+The expanded development evaluation contains 15 queries. Further improvements should include:
 
-Further work should include:
+- Creating an independent held-out evaluation set.
+- Reviewing relevance judgments independently of model outputs.
+- Investigating weak retrieval topics, especially devotion and fear.
+- Evaluating query formulation and retrieval alternatives.
+- Testing retrieval quality across additional question types.
 
-- More evaluation queries
-- Broader relevance judgements
-- Additional embedding model comparisons
-- Retrieval error analysis
-- Evaluation across different question types
-- Grounded answer generation using retrieved verses
+The retrieval pipeline is integrated with the evidence-based answer synthesis and Python CLI. Retrieval quality and answer quality remain separate evaluation concerns.
 
-The current implementation performs semantic retrieval.
-It does not yet implement the complete question-answering
-generation pipeline.
+
+## 11. Embedding Model Comparison
+
+The project compared the existing MiniLM baseline with `BAAI/bge-base-en-v1.5` using the same 15-query development benchmark and top-k value of 5.
+
+| Metric | MiniLM | BGE |
+|---|---:|---:|
+| Precision@5 | 0.5200 | 0.2133 |
+| Recall@5 | 0.5103 | 0.2190 |
+| MRR | 0.9000 | 0.3800 |
+
+MiniLM performed better on all three aggregate metrics and remains the selected retrieval model.
+
+BGE was evaluated experimentally and was not adopted as the default model.
+
+Experiment outputs are stored in `evaluation/model_comparison/`.
+
+The comparison is based on a development benchmark partly informed by retrieval diagnostics. It does not establish independent test-set performance.
