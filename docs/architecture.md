@@ -2,241 +2,175 @@
 
 ## 1. Overview
 
-GitaSage follows a Retrieval-Augmented Generation (RAG)
-architecture.
+GitaSage uses semantic retrieval followed by evidence-based answer synthesis. It retrieves relevant Bhagavad Gita verses using sentence embeddings and cosine similarity, then constructs an answer from a manually curated evidence map.
 
-The system retrieves relevant Bhagavad Gita verses using
-semantic similarity and supplies the retrieved content
-to a language model for grounded answer generation.
+The default application does not use unrestricted language-model generation.
 
 ## 2. Architecture Components
 
 ### 2.1 Dataset Layer
 
-- Contains 701 Bhagavad Gita verses.
-- Stores verse identifiers and available text fields.
-- Acts as the knowledge source for retrieval.
+- Selected source snapshot containing 701 verse records and 18 chapters.
+- Stores verse identifiers, references, Sanskrit text, transliteration, and word meanings.
+- Provides the source records used by preprocessing and retrieval.
 
 ### 2.2 Preprocessing Layer
 
-- Loads and validates the dataset.
-- Checks missing values and duplicate records.
-- Normalizes text where necessary.
-- Preserves chapter and verse references.
+- Loads raw verse and chapter data.
+- Validates required fields and duplicate identifiers.
+- Cleans text and preserves canonical verse references.
+- Produces the processed CSV dataset.
+
+Module: `src/gitasage/preprocessing.py`
 
 ### 2.3 Embedding Layer
 
-Baseline model:
+Model: `sentence-transformers/all-MiniLM-L6-v2`
 
-sentence-transformers/all-MiniLM-L6-v2
+- Builds English-focused text representations.
+- Uses transliteration as a fallback when an English gloss is unavailable.
+- Produces normalized 384-dimensional vectors.
+- Saves embedding metadata and manifests.
 
-Responsibilities:
-
-- Convert each verse into a numerical vector.
-- Generate embeddings for user questions.
-- Produce 384-dimensional representations.
-- Save embeddings for reproducible retrieval.
+Module: `src/gitasage/embedding.py`
 
 ### 2.4 Retrieval Layer
 
-Baseline retrieval method: cosine similarity.
+Method: cosine similarity.
 
-Responsibilities:
+- Encodes a user query.
+- Compares the query vector with verse vectors.
+- Ranks candidate verses.
+- Returns the top-K verse records and associated metadata.
 
-- Compare question embeddings with verse embeddings.
-- Calculate similarity scores.
-- Rank verses by relevance.
-- Return the top-K verse records.
+Module: `src/gitasage/retrieval.py`
 
-### 2.5 Generation Layer
+### 2.5 Answer Synthesis Layer
 
-Baseline model:
+The default answer path uses a curated evidence map in `src/gitasage/generation.py`.
 
-Qwen/Qwen2.5-0.5B-Instruct
+- Receives the question and retrieved verse context.
+- Looks up mapped statements using canonical verse references.
+- Constructs an answer from available evidence statements.
+- Preserves supporting verse references.
+- Reports unmapped references.
+- Returns an insufficient-evidence response when no retrieved reference is mapped.
 
-Responsibilities:
+This is deterministic evidence synthesis, not free-form LLM generation.
 
-- Accept the user question.
-- Receive retrieved verse context.
-- Generate a relevant explanation.
-- Include supporting chapter and verse references.
-- Avoid presenting unsupported interpretations as established facts.
+### 2.6 QA Orchestration Layer
 
-### 2.6 Grounding and Validation Layer
+Module: `src/gitasage/qa.py`
 
-The system will implement checks for:
+- Validates the question.
+- Calls semantic retrieval.
+- Passes retrieved context to evidence synthesis.
+- Combines the answer and retrieval metadata into one result.
 
-- Whether retrieved context is available.
-- Whether the answer includes supporting verse references.
-- Whether claims are supported by retrieved context.
-- Whether the system handles insufficient context appropriately.
+### 2.7 Command-Line Interface
 
-These checks are safeguards, not proof that every generated
-statement is factually correct.
+Module: `src/gitasage/cli.py`
+
+- Loads the embedding model and local data artifacts once.
+- Accepts repeated natural-language questions.
+- Displays answers and supporting verse references.
+- Supports `exit` and `quit` commands.
+- Handles resource-loading and question-processing errors.
 
 ## 3. End-to-End Data Flow
 
-1. Load the validated Bhagavad Gita dataset.
-2. Preprocess the verse records.
-3. Generate embeddings for all verse records.
-4. Store embeddings and verse metadata.
-5. Accept a question through the Python command line.
-6. Generate an embedding for the question.
-7. Calculate cosine similarity against verse embeddings.
-8. Retrieve the highest-ranking verses.
-9. Construct a prompt containing the question and retrieved context.
-10. Generate an explanation using Qwen.
-11. Apply grounding and response validation checks.
-12. Display the answer and supporting verse references.
-
-## 4. Model Responsibilities
-
-| Model | Responsibility |
-|---|---|
-| all-MiniLM-L6-v2 | Semantic representation |
-| Qwen2.5-0.5B-Instruct | Contextual answer generation |
-
-The embedding model and generation model have separate
-responsibilities and will be evaluated accordingly.
-
-## 5. Evaluation Architecture
-
-Retrieval evaluation and generation evaluation will be
-performed separately.
-
-### Retrieval Evaluation
-
-- Hit Rate@K
-- Mean Reciprocal Rank
-- Relevance analysis
-- Configuration comparison
-
-### Generation Evaluation
-
-- Context relevance
-- Groundedness checks
-- Unsupported claim analysis
-- Response quality
-- Error analysis
-
-## 6. Reproducibility
-
-The project will use:
-
-- Centralized model configurations.
-- Version-controlled Python source code.
-- Dataset validation.
-- Consistent evaluation queries.
-- Recorded experiment results.
-- Automated tests.
-
-## 7. Known Limitations
-
-- Semantic similarity does not guarantee theological relevance.
-- A retrieved verse may be relevant but insufficient to answer a question.
-- Small language models may produce inaccurate interpretations.
-- Grounding checks cannot guarantee complete factual correctness.
-- Dataset translation and interpretation quality affect system output.
-
-## 8. Implementation Status
-
-This document describes the intended architecture.
-Individual components will be marked as implemented only
-after their functionality has been developed and verified.
-
-
-<!-- GITASAGE_IMPLEMENTATION_STATUS -->
-## Implementation Status
-
-This document describes the intended system architecture and the implementation completed so far.
-
-### Implemented Components
-
-| Component | Implementation |
-|---|---|
-| Dataset acquisition | Source verse and chapter data acquired |
-| Preprocessing | Implemented |
-| Data validation | Implemented and tested |
-| Text representation | English meanings with transliteration fallback |
-| Embedding generation | Sentence Transformers |
-| Embedding model | all-MiniLM-L6-v2 |
-| Embedding dimension | 384 |
-| Vector representation | Normalized NumPy embeddings |
-| Retrieval | Cosine similarity |
-| Ranking | Top-k verse retrieval |
-| Retrieval evaluation | Precision@5, Recall@5, MRR |
-| Automated testing | 35 tests passing |
-
-### Components Planned for Implementation
-
-1. Answer generation using Qwen/Qwen2.5-0.5B-Instruct.
-2. Prompt construction using retrieved verse context.
-3. Grounding checks to reduce unsupported answers.
-4. Insufficient-context response handling.
-5. Interactive Python command-line question-answering workflow.
-6. Answer quality evaluation and error analysis.
-
-### Current Data Flow
-
 ```text
-Bhagavad Gita Source Data
+Selected Bhagavad Gita Source
           |
           v
 Dataset Preprocessing
           |
           v
-English-focused Text Representation
+English-Focused Text Representation
           |
           v
-Sentence Transformer
+Sentence Transformer Embeddings
           |
           v
-Normalized Verse Embeddings
+Stored Verse Vectors and Metadata
           |
           v
-User Query
+User Question (CLI)
           |
           v
 Query Embedding
           |
           v
-Cosine Similarity Search
+Cosine Similarity Retrieval
           |
           v
-Ranked Relevant Verses
+Top-K Retrieved Verses
+          |
+          v
+Curated Evidence Mapping
+          |
+          v
+Evidence-Based Answer
+          |
+          v
+Answer and Verse References
 ```
 
-### Planned Generation Flow
+## 4. Model Experiment
 
-```text
-Ranked Relevant Verses
-          |
-          v
-Context and Prompt Construction
-          |
-          v
-Language Model
-          |
-          v
-Grounding and Response Checks
-          |
-          v
-Answer with Verse References
-```
+`Qwen/Qwen2.5-0.5B-Instruct` was loaded and experimentally evaluated for answer generation.
 
-The generation workflow is a planned extension. Answer generation is not yet implemented.
+Initial outputs included claims not sufficiently supported by retrieved context. The model was therefore not selected for the default answer path. The current CLI does not require loading Qwen.
 
-### Implementation Notes
+The sentence-transformer model remains responsible for semantic representation and retrieval.
 
-- The selected source dataset contains 701 verse records.
-- The embedding model produces 384-dimensional vectors.
-- English meanings are used for the current English-language retrieval baseline.
-- Transliteration is used as a fallback when English meanings are unavailable.
-- The current evaluation contains three manually annotated queries.
-- Initial retrieval metrics are preliminary and require evaluation on a larger dataset.
+## 5. Evaluation
 
-### Related Documentation
+### Retrieval
 
-- [Dataset](dataset.md)
-- [Embedding Pipeline](embedding.md)
-- [Semantic Retrieval](retrieval.md)
+- Precision@5
+- Recall@5
+- Mean Reciprocal Rank
+- Relevance analysis
+
+The initial benchmark contains three manually annotated queries. Its metrics are preliminary.
+
+### Answer Synthesis
+
+- Presence of mapped evidence.
+- Preservation of supporting references.
+- Insufficient-evidence handling.
+- Manual review of answer relevance and wording.
+
+The current evidence map is limited. Passing software tests does not prove that every interpretation is complete or authoritative.
+
+## 6. Reproducibility
+
+- Source data provenance and checksums are recorded.
+- Preprocessing and retrieval logic are implemented in Python modules.
+- Embedding manifests record artifact information.
+- Automated tests validate core components.
+- Generated data and embedding artifacts are kept out of Git.
+
+## 7. Known Limitations
+
+- The selected dataset contains 701 records under its source numbering convention.
+- The embedding model may retrieve semantically related but insufficient verses.
+- The manually curated evidence map covers only selected references.
+- Source word meanings are lexical glosses and may not convey every interpretive nuance.
+- The answer synthesis system does not independently verify theological interpretations.
+- Retrieval metrics use a small benchmark and are not generalizable performance guarantees.
+
+## 8. Implementation Status
+
+| Component | Status |
+|---|---|
+| Dataset acquisition | Implemented |
+| Preprocessing and validation | Implemented and tested |
+| Embedding generation | Implemented and tested |
+| Semantic retrieval | Implemented and tested |
+| Retrieval evaluation | Initial benchmark completed |
+| Evidence-based answer synthesis | Implemented and tested |
+| Interactive Python CLI | Implemented and tested |
+| Automated test suite | 45 tests passing |
+| Expanded answer-quality evaluation | Future improvement |

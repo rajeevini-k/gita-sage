@@ -1,130 +1,119 @@
-
 # GitaSage
 
-### An AI-Powered Bhagavad Gita Question-Answering System
+### A Python-Based Bhagavad Gita Question-Answering System
 
-GitaSage is a Python-based Retrieval-Augmented Generation (RAG) application that answers natural-language questions using the teachings of the Bhagavad Gita.
+GitaSage is a Python-based semantic retrieval and evidence-synthesis application that answers natural-language questions using a selected Bhagavad Gita verse dataset.
 
-It combines semantic search with grounded language generation to retrieve relevant Bhagavad Gita verses and generate context-aware explanations based on the retrieved content.
+It retrieves relevant verses using sentence embeddings and cosine similarity, then constructs answers from a manually curated evidence map. Every answer includes supporting verse references.
 
-The application is designed to run through a Python command-line interface. It does not require a website, frontend, or web hosting.
-
-The project focuses on building a reproducible, testable, and evaluable AI/ML pipeline rather than a simple chatbot.
-
----
+The application runs through an interactive Python command-line interface. It does not require a website, frontend, API server, or web hosting.
 
 ## 1. Problem Statement
 
-Traditional keyword-based searches may fail to identify relevant Bhagavad Gita verses when users ask questions in natural language.
-
-For example, a user asking:
-
-> How can I remain calm during difficult situations?
-
-may need teachings related to equanimity, self-control, and detachment, even if those exact words do not appear in the verse.
-
-GitaSage addresses this problem through semantic retrieval and context-grounded answer generation.
+Keyword-based searches can fail to identify relevant Bhagavad Gita verses when users ask questions in natural language. GitaSage addresses this through semantic retrieval and evidence-based answer synthesis.
 
 ## 2. Project Objectives
 
-- Build a semantic search system over the selected source's 701 Bhagavad Gita verse records.
-- Generate vector embeddings for the verse dataset.
+- Prepare and validate a Bhagavad Gita verse dataset.
+- Generate English-focused sentence embeddings.
 - Retrieve relevant verses using cosine similarity.
-- Generate explanations using a language model.
-- Ground generated responses in retrieved verses.
-- Evaluate retrieval quality and generation reliability.
-- Compare model and retrieval configurations.
-- Analyze errors, limitations, and failure cases.
-- Implement automated tests and reproducible workflows.
+- Construct answers using mapped source evidence.
+- Display supporting verse references.
+- Handle questions with insufficient mapped evidence.
+- Evaluate retrieval quality and document limitations.
+- Implement automated tests and a Python CLI.
 
 ## 3. Technology Stack
 
 | Component | Technology |
 |---|---|
-| Programming language | Python |
-| Development environment | Google Colab |
-| Application interface | Python command line |
-| Dataset | Bhagavad Gita Sanskrit corpus (701 records) |
+| Language | Python |
+| Environment | Google Colab |
+| Interface | Python CLI |
+| Dataset | Selected Bhagavad Gita source snapshot |
 | Embedding model | `sentence-transformers/all-MiniLM-L6-v2` |
 | Embedding dimension | 384 |
-| Generation model | `Qwen/Qwen2.5-0.5B-Instruct` |
 | Retrieval | Cosine similarity |
-| ML libraries | Sentence Transformers, Transformers |
+| Answer synthesis | Curated evidence mapping |
 | Data processing | Pandas, NumPy |
-| Evaluation | Scikit-learn, custom metrics |
+| ML libraries | Sentence Transformers, scikit-learn |
 | Testing | Pytest |
 | Version control | Git and GitHub |
 
+Qwen2.5-0.5B-Instruct was experimentally evaluated for answer generation. Its initial outputs were not sufficiently grounded, so it is not used by the default CLI answer path.
+
 ## 4. System Architecture
 
-The intended application follows this pipeline:
-
-1. Load the Bhagavad Gita verse dataset.
-2. Validate and preprocess verse records.
-3. Generate embeddings using the selected embedding model.
-4. Store embeddings and associated verse metadata.
-5. Convert a user's question into an embedding.
-6. Retrieve the most relevant verses using cosine similarity.
-7. Pass the retrieved context to the generation model.
-8. Generate an explanation grounded in the retrieved verses.
-9. Check answer grounding and evaluate system performance.
+1. Load the selected source dataset.
+2. Preprocess and validate verse records.
+3. Generate English-focused verse embeddings.
+4. Encode the user question.
+5. Retrieve the top five verses using cosine similarity.
+6. Match retrieved verse references against the curated evidence map.
+7. Construct an answer from available mapped evidence.
+8. Display the answer, supporting references, and grounding status.
 
 ## 5. Dataset
 
-The initial dataset is sourced from:
+Source repository: https://github.com/gita/gita
 
-**Repository:** https://github.com/gita/gita
+The selected source snapshot contains 701 verse records and 18 chapters. This count follows the selected source numbering convention and is not a universal verse count across all editions.
 
-The selected source snapshot contains:
+The processed dataset contains 11 fields, including verse references, Sanskrit text, transliteration, word meanings, chapter metadata, and retrieval text.
 
-| Resource | Records |
+Dataset provenance, checksums, preprocessing, and validation are documented in [docs/dataset.md](docs/dataset.md).
+
+## 6. Retrieval Evaluation
+
+The initial manually annotated benchmark contains three queries: anger, duty, and mind.
+
+| Metric | Initial result |
 |---|---:|
-| Sanskrit verses | 701 |
-| Chapters | 18 |
+| Precision@5 | 0.8000 |
+| Recall@5 | 0.5714 |
+| Mean Reciprocal Rank | 1.0000 |
 
-The processed dataset contains 11 fields, including:
+These are preliminary results from a small benchmark and should not be treated as general performance estimates.
 
-- Verse and chapter identifiers
-- Verse references
-- Sanskrit text
-- Transliteration
-- Word meanings
-- Chapter names and summaries
-- Retrieval text
+## 7. Answer Synthesis and Limitations
 
-The original JSON files are preserved separately from the processed dataset.
+- Answers are constructed from a manually curated mapping of selected verse references to explanatory statements.
+- Retrieved verses without a mapping are not silently converted into generated claims.
+- If no retrieved verse has mapped evidence, the system returns an insufficient-evidence response.
+- The evidence map is limited and is not a complete interpretation of the Bhagavad Gita.
+- Source word meanings are lexical glosses, not independently verified theological commentary.
+- Semantic similarity does not guarantee that a retrieved verse fully answers the question.
+- Evidence-based synthesis reduces unrestricted generation but does not establish theological authority or eliminate all interpretation errors.
 
-Dataset provenance, source checksums, preprocessing methodology, and validation details are documented in [`docs/dataset.md`](docs/dataset.md).
+See [docs/generation.md](docs/generation.md) for the answer synthesis design and model experiment notes.
 
-**Important:** The 701-record count follows the selected source's numbering convention. It is not a claim that all Bhagavad Gita editions use the same verse count.
+## 8. Run the Application
 
-## 6. Evaluation Strategy
+Ensure the processed dataset and English-focused embedding artifacts exist in their expected project directories. These generated data and model artifacts are not committed to Git.
 
-### Retrieval Evaluation
+From the project root, run:
 
-The retrieval pipeline will be evaluated using:
+```bash
+PYTHONPATH=src python -m gitasage.cli
+```
 
-- Hit Rate@K
-- Mean Reciprocal Rank (MRR@K)
-- Retrieval relevance analysis
+Enter a question when prompted. Type `exit` or `quit` to close the application.
 
-### Generation Evaluation
+The first run may download the embedding model if it is not already cached.
 
-The generation pipeline will be evaluated using:
+## 9. Testing
 
-- Context relevance
-- Groundedness
-- Unsupported claim detection
-- Response quality
-- Failure-case analysis
+Run the automated test suite from the project root:
 
-### Experimental Comparison
+```bash
+PYTHONPATH=src python -m pytest tests/ -v
+```
 
-Different retrieval and model configurations will be compared using consistent evaluation queries.
+Latest verified result: **45 tests passed**.
 
-Actual experimental results will be documented after implementation and execution.
+The tests cover preprocessing, embedding validation, semantic retrieval, evidence synthesis, and CLI behaviour.
 
-## 7. Project Structure
+## 10. Project Structure
 
 ```text
 gita-sage/
@@ -135,105 +124,42 @@ gita-sage/
 ├── data/
 │   ├── raw/
 │   └── processed/
-├── docs/
-│   ├── architecture.md
-│   └── dataset.md
-├── evaluation/
-├── notebooks/
-├── results/
-├── src/
-│   └── gitasage/
-│       ├── __init__.py
-│       └── preprocessing.py
-├── tests/
-│   └── test_preprocessing.py
-├── .gitignore
-├── requirements.txt
-└── README.md
-
-
-<!-- GITASAGE_IMPLEMENTATION_STATUS -->
-## Implementation Status
-
-GitaSage is a Python-based Retrieval-Augmented Generation (RAG) project designed to answer Bhagavad Gita questions using relevant retrieved verses.
-
-### Completed Phases
-
-**Phase 1 - Project Setup**
-- Repository structure established.
-- Configuration and dependency files created.
-- Initial documentation added.
-
-**Phase 2 - Dataset Preparation**
-- Source dataset acquired.
-- 701 verse records processed.
-- Data cleaning and validation implemented.
-- Automated preprocessing tests added.
-
-**Phase 3 - Embeddings and Semantic Retrieval**
-- English-focused embedding representation implemented.
-- Transliteration fallback added.
-- Sentence Transformers model: all-MiniLM-L6-v2.
-- 384-dimensional embeddings generated for 701 verses.
-- Cosine similarity-based retrieval implemented.
-- Initial retrieval evaluation completed.
-- Automated test suite: 35 tests passing.
-
-### Planned Phases
-
-**Phase 4 - Answer Generation**
-- Integrate Qwen/Qwen2.5-0.5B-Instruct.
-- Generate answers using retrieved verse context.
-- Include supporting verse references.
-- Handle questions with insufficient context.
-
-**Phase 5 - Evaluation and Quality Improvements**
-- Evaluate answer grounding and relevance.
-- Conduct retrieval and generation error analysis.
-- Expand the evaluation dataset.
-- Add further automated tests.
-
-**Phase 6 - Python Question-Answering Application**
-- Implement an interactive command-line workflow.
-- Allow users to enter questions directly in Python.
-- Display answers with supporting verse references.
-
-### Project Structure
-
-```text
-gita-sage/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── artifacts/
-│   ├── embeddings/
-│   └── indexes/
-├── src/
-│   └── gitasage/
-│       ├── __init__.py
-│       ├── preprocessing.py
-│       ├── embedding.py
-│       └── retrieval.py
-├── evaluation/
-│   └── retrieval_ground_truth.csv
-├── tests/
-├── configs/
-├── results/
 ├── docs/
 │   ├── architecture.md
 │   ├── dataset.md
 │   ├── embedding.md
-│   └── retrieval.md
+│   ├── retrieval.md
+│   └── generation.md
+├── evaluation/
 ├── notebooks/
+├── results/
+├── src/gitasage/
+│   ├── preprocessing.py
+│   ├── embedding.py
+│   ├── retrieval.py
+│   ├── generation.py
+│   ├── qa.py
+│   └── cli.py
+├── tests/
 ├── .gitignore
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
-### Technical Documentation
+## 11. Implementation Status
+
+| Phase | Work | Status |
+|---|---|---|
+| 1 | Repository setup and architecture documentation | Complete |
+| 2 | Dataset acquisition, preprocessing, and validation | Complete |
+| 3 | English-focused embeddings and semantic retrieval | Complete |
+| 4 | Evidence-based answer synthesis and Python CLI | Implemented and tested |
+| 5 | Expanded evaluation and answer-quality analysis | Future improvement |
+
+## 12. Technical Documentation
 
 - [Dataset Preparation](docs/dataset.md)
 - [System Architecture](docs/architecture.md)
 - [Embedding Pipeline](docs/embedding.md)
 - [Semantic Retrieval](docs/retrieval.md)
-
-**Current status:** Dataset preparation, embedding generation, and semantic retrieval are implemented. Answer generation and the interactive question-answering application are planned.
+- [Answer Synthesis](docs/generation.md)
