@@ -1,0 +1,20 @@
+{
+    "project_name": "GitaSage",
+    "dataset": {
+        "name": "Bhagavad Gita",
+        "expected_verses": 701
+    },
+    "embedding": {
+        "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+        "dimension": 384
+    },
+    "generation": {
+        "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+        "max_new_tokens": 256,
+        "temperature": 0.2
+    },
+    "retrieval": {
+        "similarity_metric": "cosine",
+        "top_k": 5
+    }
+}
