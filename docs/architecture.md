@@ -143,3 +143,100 @@ The project will use:
 This document describes the intended architecture.
 Individual components will be marked as implemented only
 after their functionality has been developed and verified.
+
+
+<!-- GITASAGE_IMPLEMENTATION_STATUS -->
+## Implementation Status
+
+This document describes the intended system architecture and the implementation completed so far.
+
+### Implemented Components
+
+| Component | Implementation |
+|---|---|
+| Dataset acquisition | Source verse and chapter data acquired |
+| Preprocessing | Implemented |
+| Data validation | Implemented and tested |
+| Text representation | English meanings with transliteration fallback |
+| Embedding generation | Sentence Transformers |
+| Embedding model | all-MiniLM-L6-v2 |
+| Embedding dimension | 384 |
+| Vector representation | Normalized NumPy embeddings |
+| Retrieval | Cosine similarity |
+| Ranking | Top-k verse retrieval |
+| Retrieval evaluation | Precision@5, Recall@5, MRR |
+| Automated testing | 35 tests passing |
+
+### Components Planned for Implementation
+
+1. Answer generation using Qwen/Qwen2.5-0.5B-Instruct.
+2. Prompt construction using retrieved verse context.
+3. Grounding checks to reduce unsupported answers.
+4. Insufficient-context response handling.
+5. Interactive Python command-line question-answering workflow.
+6. Answer quality evaluation and error analysis.
+
+### Current Data Flow
+
+```text
+Bhagavad Gita Source Data
+          |
+          v
+Dataset Preprocessing
+          |
+          v
+English-focused Text Representation
+          |
+          v
+Sentence Transformer
+          |
+          v
+Normalized Verse Embeddings
+          |
+          v
+User Query
+          |
+          v
+Query Embedding
+          |
+          v
+Cosine Similarity Search
+          |
+          v
+Ranked Relevant Verses
+```
+
+### Planned Generation Flow
+
+```text
+Ranked Relevant Verses
+          |
+          v
+Context and Prompt Construction
+          |
+          v
+Language Model
+          |
+          v
+Grounding and Response Checks
+          |
+          v
+Answer with Verse References
+```
+
+The generation workflow is a planned extension. Answer generation is not yet implemented.
+
+### Implementation Notes
+
+- The selected source dataset contains 701 verse records.
+- The embedding model produces 384-dimensional vectors.
+- English meanings are used for the current English-language retrieval baseline.
+- Transliteration is used as a fallback when English meanings are unavailable.
+- The current evaluation contains three manually annotated queries.
+- Initial retrieval metrics are preliminary and require evaluation on a larger dataset.
+
+### Related Documentation
+
+- [Dataset](dataset.md)
+- [Embedding Pipeline](embedding.md)
+- [Semantic Retrieval](retrieval.md)

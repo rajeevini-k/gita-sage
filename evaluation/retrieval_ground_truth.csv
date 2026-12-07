@@ -1,0 +1,4 @@
+query_id,query,relevant_verses,topic
+Q001,How can I control my anger and emotions?,"['2.62', '2.63', '3.37', '4.10', '5.23', '5.26', '16.21']",anger_and_emotional_control
+Q002,How should I perform my duties without worrying about results?,"['2.47', '2.49', '3.8', '3.9', '3.20', '3.35', '18.47']",duty_and_detachment
+Q003,How can I train my mind and achieve self-control?,"['2.60', '2.64', '3.43', '6.10', '6.12', '6.14', '6.18']",mind_control

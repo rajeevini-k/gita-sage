@@ -150,3 +150,90 @@ gita-sage/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+
+<!-- GITASAGE_IMPLEMENTATION_STATUS -->
+## Implementation Status
+
+GitaSage is a Python-based Retrieval-Augmented Generation (RAG) project designed to answer Bhagavad Gita questions using relevant retrieved verses.
+
+### Completed Phases
+
+**Phase 1 - Project Setup**
+- Repository structure established.
+- Configuration and dependency files created.
+- Initial documentation added.
+
+**Phase 2 - Dataset Preparation**
+- Source dataset acquired.
+- 701 verse records processed.
+- Data cleaning and validation implemented.
+- Automated preprocessing tests added.
+
+**Phase 3 - Embeddings and Semantic Retrieval**
+- English-focused embedding representation implemented.
+- Transliteration fallback added.
+- Sentence Transformers model: all-MiniLM-L6-v2.
+- 384-dimensional embeddings generated for 701 verses.
+- Cosine similarity-based retrieval implemented.
+- Initial retrieval evaluation completed.
+- Automated test suite: 35 tests passing.
+
+### Planned Phases
+
+**Phase 4 - Answer Generation**
+- Integrate Qwen/Qwen2.5-0.5B-Instruct.
+- Generate answers using retrieved verse context.
+- Include supporting verse references.
+- Handle questions with insufficient context.
+
+**Phase 5 - Evaluation and Quality Improvements**
+- Evaluate answer grounding and relevance.
+- Conduct retrieval and generation error analysis.
+- Expand the evaluation dataset.
+- Add further automated tests.
+
+**Phase 6 - Python Question-Answering Application**
+- Implement an interactive command-line workflow.
+- Allow users to enter questions directly in Python.
+- Display answers with supporting verse references.
+
+### Project Structure
+
+```text
+gita-sage/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── artifacts/
+│   ├── embeddings/
+│   └── indexes/
+├── src/
+│   └── gitasage/
+│       ├── __init__.py
+│       ├── preprocessing.py
+│       ├── embedding.py
+│       └── retrieval.py
+├── evaluation/
+│   └── retrieval_ground_truth.csv
+├── tests/
+├── configs/
+├── results/
+├── docs/
+│   ├── architecture.md
+│   ├── dataset.md
+│   ├── embedding.md
+│   └── retrieval.md
+├── notebooks/
+├── .gitignore
+└── requirements.txt
+```
+
+### Technical Documentation
+
+- [Dataset Preparation](docs/dataset.md)
+- [System Architecture](docs/architecture.md)
+- [Embedding Pipeline](docs/embedding.md)
+- [Semantic Retrieval](docs/retrieval.md)
+
+**Current status:** Dataset preparation, embedding generation, and semantic retrieval are implemented. Answer generation and the interactive question-answering application are planned.
