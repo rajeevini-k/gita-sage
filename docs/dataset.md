@@ -151,14 +151,31 @@ Automated preprocessing tests:
 
 ## 9. Reproducibility
 
-To reproduce the processed dataset:
+The complete dataset preparation workflow is available through:
 
-1. Obtain the source JSON files from the repository URLs above.
-2. Place them in `data/raw/`.
-3. Install the project dependencies.
-4. Execute the preprocessing module.
+`scripts/build_assets.py`
 
-The preprocessing module exposes the `preprocess_dataset()` function for this workflow.
+From the project root, install dependencies and execute:
+
+```bash
+pip install -r requirements.txt
+python scripts/build_assets.py
+```
+
+The script downloads the source JSON files, verifies their SHA-256
+checksums against the recorded project snapshot, and runs the
+`preprocess_dataset()` pipeline.
+
+The processed dataset is saved to:
+
+`data/processed/verses.csv`
+
+The original source JSON files are retained under `data/raw/`.
+Generated data files are excluded from Git.
+
+For preprocessing an already downloaded source snapshot, the reusable
+function is `preprocess_dataset(raw_dir, output_path)` in
+`src/gitasage/preprocessing.py`.
 
 ## 10. Limitations
 

@@ -146,11 +146,20 @@ The current evidence map is limited. Passing software tests does not prove that 
 
 ## 6. Reproducibility
 
-- Source data provenance and checksums are recorded.
+- Source data provenance and SHA-256 checksums are recorded.
 - Preprocessing and retrieval logic are implemented in Python modules.
-- Embedding manifests record artifact information.
-- Automated tests validate core components.
+- `scripts/build_assets.py` recreates the processed dataset and embedding artifacts.
+- Embedding manifests record artifact information and integrity checksums.
 - Generated data and embedding artifacts are kept out of Git.
+- The asset-generation script was verified against the original embedding checksum.
+- Automated tests validate core components.
+
+To rebuild the assets from the project root:
+
+```bash
+pip install -r requirements.txt
+python scripts/build_assets.py
+```
 
 ## 7. Known Limitations
 
@@ -176,4 +185,4 @@ The current evidence map is limited. Passing software tests does not prove that 
 | Evidence-based answer synthesis | Implemented and tested |
 | Interactive Python CLI | Implemented and tested |
 | Automated test suite | 45 tests passing |
-| Expanded answer-quality evaluation | Future improvement |
+| Expanded evidence map | Implemented and tested; formal answer-quality evaluation remains future work |

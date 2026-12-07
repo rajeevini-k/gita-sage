@@ -93,9 +93,31 @@ Detailed results and experiment artifacts are stored under `evaluation/`.
 
 See [docs/generation.md](docs/generation.md) for the answer synthesis design and model experiment notes.
 
-## 8. Run the Application
+## 8. Setup and Reproducibility
 
-Ensure the processed dataset and English-focused embedding artifacts exist in their expected project directories. These generated data and model artifacts are not committed to Git.
+Generated datasets and embedding artifacts are excluded from Git.
+Recreate them from the verified source snapshot using:
+
+```bash
+pip install -r requirements.txt
+python scripts/build_assets.py
+```
+
+The script verifies source JSON checksums, preprocesses the 701 verses,
+generates normalized MiniLM embeddings, creates aligned metadata,
+and writes an embedding manifest.
+
+Generated files:
+
+- `data/processed/verses.csv`
+- `artifacts/embeddings/verse_embeddings_english_v1.npy`
+- `artifacts/embeddings/embedding_metadata_english_v1.csv`
+- `artifacts/embeddings/embedding_manifest_english_v1.json`
+
+The embedding model is downloaded automatically on first use.
+Asset generation uses CPU.
+
+## 9. Run the Application
 
 From the project root, run:
 
@@ -107,7 +129,7 @@ Enter a question when prompted. Type `exit` or `quit` to close the application.
 
 The first run may download the embedding model if it is not already cached.
 
-## 9. Testing
+## 10. Testing
 
 Run the automated test suite from the project root:
 
@@ -119,7 +141,7 @@ Latest verified result: **45 tests passed**.
 
 The tests cover preprocessing, embedding validation, semantic retrieval, evidence synthesis, and CLI behaviour.
 
-## 10. Project Structure
+## 11. Project Structure
 
 ```text
 gita-sage/
@@ -139,6 +161,8 @@ gita-sage/
 ├── evaluation/
 ├── notebooks/
 ├── results/
+├── scripts/
+│   └── build_assets.py
 ├── src/gitasage/
 │   ├── preprocessing.py
 │   ├── embedding.py
@@ -152,7 +176,7 @@ gita-sage/
 └── README.md
 ```
 
-## 11. Implementation Status
+## 12. Implementation Status
 
 | Phase | Work | Status |
 |---|---|---|
@@ -161,8 +185,9 @@ gita-sage/
 | 3 | English-focused embeddings and semantic retrieval | Complete |
 | 4 | Evidence-based answer synthesis and Python CLI | Implemented and tested |
 | 5 | Expanded retrieval evaluation and embedding model comparison | Development evaluation completed; further validation needed |
+| 6 | Expanded evidence map, reproducible asset generation, and end-to-end CLI validation | Implemented and tested; formal answer-quality evaluation remains future work |
 
-## 12. Technical Documentation
+## 13. Technical Documentation
 
 - [Dataset Preparation](docs/dataset.md)
 - [System Architecture](docs/architecture.md)

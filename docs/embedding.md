@@ -99,19 +99,43 @@ recreated using the documented pipeline.
 
 ## 8. Reproducibility
 
-The embedding pipeline is implemented in:
+The complete asset-generation workflow is implemented in:
 
-src/gitasage/embedding.py
+`scripts/build_assets.py`
 
-The reusable functions include:
+Run it from the project root:
 
-- extract_english_meanings()
-- build_english_embedding_dataset()
-- validate_english_embedding_dataset()
-- generate_embeddings()
+```bash
+pip install -r requirements.txt
+python scripts/build_assets.py
+```
 
-The model name, embedding dimension, and sequence length are
-documented in the project configuration.
+The script:
+
+1. Verifies the source dataset checksums.
+2. Rebuilds the processed 701-verse dataset.
+3. Extracts English meanings, using transliteration as a fallback.
+4. Validates embedding text and token limits.
+5. Generates normalized MiniLM embeddings on CPU in batches of 32.
+6. Creates aligned seven-column metadata.
+7. Saves an embedding manifest and embedding checksum.
+
+The generated baseline artifacts are:
+
+- `artifacts/embeddings/verse_embeddings_english_v1.npy`
+- `artifacts/embeddings/embedding_metadata_english_v1.csv`
+- `artifacts/embeddings/embedding_manifest_english_v1.json`
+
+The reusable embedding functions are implemented in
+`src/gitasage/embedding.py`:
+
+- `extract_english_meanings()`
+- `build_english_embedding_dataset()`
+- `validate_english_embedding_dataset()`
+- `generate_embeddings()`
+
+The generated artifacts are excluded from Git and can be recreated
+using the asset-generation script.
 
 ## 9. Limitations
 

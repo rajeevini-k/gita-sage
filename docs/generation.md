@@ -21,7 +21,9 @@ Orchestration module: `src/gitasage/qa.py`
 
 The answer function returns structured information including the question, answer, supporting verse references, unmapped references, grounding status, and answer method.
 
-The evidence map contains selected verse references and explanatory statements based on the source glosses. It is a limited manually curated resource, not a complete translation or authoritative theological commentary.
+The evidence map contains selected verse references and explanatory statements based on the source glosses. Its coverage was expanded during Phase 6. It is a limited manually curated resource, not a complete translation or authoritative theological commentary.
+
+The current implementation combines mapped statements associated with the retrieved top-five verses. It does not yet evaluate each statement's relevance to the exact wording or intent of the user's question. Consequently, a mapped statement may be included even when it is only broadly related to the question.
 
 ## 4. Language Model Experiment
 
@@ -44,6 +46,8 @@ Automated tests cover:
 - CLI output, question processing, and resource-loading errors.
 
 The complete project test suite has passed 45 tests.
+
+An end-to-end CLI smoke test was also completed using an anger-and-emotions question. The CLI loaded its resources, retrieved verses, produced an evidence-based answer with supporting references, and exited successfully.
 
 ## 6. Limitations and Future Work
 

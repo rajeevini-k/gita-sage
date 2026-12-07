@@ -1,20 +1,20 @@
 {
-    "project_name": "GitaSage",
-    "dataset": {
-        "name": "Bhagavad Gita",
-        "expected_verses": 701
-    },
-    "embedding": {
-        "model_name": "sentence-transformers/all-MiniLM-L6-v2",
-        "dimension": 384
-    },
-    "generation": {
-        "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
-        "max_new_tokens": 256,
-        "temperature": 0.2
-    },
-    "retrieval": {
-        "similarity_metric": "cosine",
-        "top_k": 5
-    }
+  "project_name": "GitaSage",
+  "dataset": {
+    "name": "Bhagavad Gita",
+    "expected_verses": 701
+  },
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384
+  },
+  "generation": {
+    "method": "curated_evidence_mapping",
+    "model_name": null,
+    "description": "Deterministic evidence-based synthesis using a manually curated verse mapping."
+  },
+  "retrieval": {
+    "similarity_metric": "cosine",
+    "top_k": 5
+  }
 }

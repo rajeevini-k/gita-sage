@@ -7,3 +7,4 @@ scikit-learn
 datasets
 pytest
 tqdm
+requests
